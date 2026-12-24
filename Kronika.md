@@ -112,6 +112,10 @@ W 1894 roku landrat napisał, że nikt, kto widzi to miejsce, nie wpadłby na 
 
 Landrat tłumaczy, czyj jest dworzec. Druk sejmowy z 1895 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
 
+### Od 1843 roku
+
+August Conrad skończył seminarium nauczycielskie w Grudziądzu w 1843 roku. W 1887 roku miał 63 lata i uczył we wsi sam 98 dzieci. Szkoła była katolicka. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+
 ### Trzeci raz w tym roku
 
 We wrześniu 1886 roku w ogrodzie Platha pod wsią róża zakwitła trzeci raz w roku. Obok stały w kwiecie wiśnie. Gazeta tłumaczyła to upałem. [24](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_221_139730)
@@ -248,7 +252,7 @@ W czerwcu 2010 roku rodzice przedszkolaków zagrali dla dzieci „Czerwonego K
 
 ### Wieś rośnie
 
-W 1939 roku mieszkało tu 708 osób. [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) W 2002 roku 637, a w 2021 roku 727. [76](https://www.polskawliczbach.pl/wies_Gledowo) Do kościoła wchodzi się trzy stopnie w dół. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
+W 1939 roku mieszkało tu 708 osób. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) W 2002 roku 637, a w 2021 roku 727. [77](https://www.polskawliczbach.pl/wies_Gledowo) Do kościoła wchodzi się trzy stopnie w dół. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
 
 ## Kalendarium
 
@@ -336,7 +340,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 2006** — Znicz gra z piłkarkami Victorii Sianów. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
 
-**2021** — Spis: 727 mieszkańców. [76](https://www.polskawliczbach.pl/wies_Gledowo)
+**2021** — Spis: 727 mieszkańców. [77](https://www.polskawliczbach.pl/wies_Gledowo)
 
 ## Liczby, nazwy, osoby
 
@@ -354,10 +358,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 543 | Już bez dworca. Z folwarkiem Augusthof, 35 osób. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 578 | 290 mężczyzn i 288 kobiet. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 787 | 269 ewangelików, 506 katolików, 4 Żydów. [48](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) |
-| 1933 | 721 | Spis powszechny. [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 708 | Spis powszechny. [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2002 | 637 | Spis powszechny. [76](https://www.polskawliczbach.pl/wies_Gledowo) |
-| 2021 | 727 | Spis powszechny. [76](https://www.polskawliczbach.pl/wies_Gledowo) |
+| 1933 | 721 | Spis powszechny. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 708 | Spis powszechny. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 637 | Spis powszechny. [77](https://www.polskawliczbach.pl/wies_Gledowo) |
+| 2021 | 727 | Spis powszechny. [77](https://www.polskawliczbach.pl/wies_Gledowo) |
 
 ### Imiona i nazwiska
 
@@ -405,7 +409,7 @@ Miejscowości o nazwie Lichtenhagen było wiele. Szukaj zestawu *Lichtenhagen, 
 
 W 1910 roku i katolicy, i ewangelicy należeli do parafii w Człuchowie. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Nazwisko Semrau było w okolicy częste, więc sprawdzaj imiona i daty.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [78](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -451,7 +455,7 @@ Kościół okradziony tej samej nocy, co tutejszy. [46](https://archive.org/deta
 
 Wieś na zachód od Człuchowa. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Polnica](https://adamzorib.github.io/polnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Słupia](https://adamzorib.github.io/slupia/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od dworca do jeziora
 
@@ -495,7 +499,7 @@ Ględowo, bis 1945 Lichtenhagen, liegt östlich von Schlochau hinter dem See. Am
 
 1848 saß der Freischulze Semrau in der preußischen Nationalversammlung. [15](https://www.digitale-sammlungen.de/de/view/bsb10015002?page=19) 1863 stellte der Ökonomiekommissar Martins öffentlich fünf Fragen zu dem Offizier, der seinen Sohn im Duell getötet hatte. [19](https://www.digitale-sammlungen.de/de/view/bsb10487708?page=934) Der Bahnhof Schlochau gehörte lange zur Gemeinde Lichtenhagen, obwohl er über zwei Kilometer vom Dorf entfernt lag. [33](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
 
-Einwohner: 166 im Jahr 1822, 426 im Jahr 1871, 578 im Jahr 1910, 787 im Jahr 1925, 708 im Jahr 1939. [12](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=101) [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [48](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Einwohner: 166 im Jahr 1822, 426 im Jahr 1871, 578 im Jahr 1910, 787 im Jahr 1925, 708 im Jahr 1939. [12](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=101) [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [48](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 Zur Familienforschung: beide Konfessionen gehörten 1910 zu den Pfarreien in Schlochau. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Der untere Teil des Kirchturms besteht aus Feldsteinen. [74](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
 
@@ -725,13 +729,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 74. [Zdjęcia kościoła w Ględowie, Januszk57, 22 IV 2025, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo) · PL  
    Cztery fotografie kościoła: wieża i nawa. — Sprawdzono ze źródłem · XII 2026
 
-75. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+75. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
+   S. 125, nr 31: jednoklasowa szkoła katolicka, 98 uczniów, nauczyciel August Conrad, ur. 8 III 1824, seminarium w Grudziądzu 1843. — Odczyt ze skanu · XII 2026
+
+76. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Lichtenhagen: 1925: 787, 1933: 721, 1939: 708. — Sprawdzono ze źródłem · XII 2026
 
-76. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Gledowo) · PL  
+77. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Gledowo) · PL  
    Mieszkańcy w spisach powszechnych: 637 w 2002 roku i 727 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+78. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
