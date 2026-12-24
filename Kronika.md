@@ -160,9 +160,9 @@ Notatka w gazecie „Der Gesellige”. [36](https://archive.org/details/kpbc.um
 
 ### Pierwszy obchód
 
-Rost miał dziewiętnaście lat i był czeladnikiem szewskim. W piątek 16 lutego 1900 roku pierwszy raz szedł jako listonosz do pomocy. Trasa wiodła z Człuchowa przez Lichtenhagen, [Dębnicę](https://adamzorib.github.io/debnica/) i Buschwinkel z powrotem do miasta, około dwunastu kilometrów. Była śnieżyca. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up) [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_043_163308/page/n2/mode/1up)
+Rost miał dziewiętnaście lat i był czeladnikiem szewskim. W piątek 16 lutego 1900 roku pierwszy raz szedł jako listonosz do pomocy. Trasa wiodła z Człuchowa przez Lichtenhagen, [Dębnicę](https://adamzorib.github.io/debnica/) i [Sieroczyn](https://adamzorib.github.io/sieroczyn/#listonosz), wtedy Buschwinkel, z powrotem do miasta, około dwunastu kilometrów. Była śnieżyca. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up) [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_043_163308/page/n2/mode/1up)
 
-W Buschwinkel, niedaleko jakiegoś gospodarstwa, usiadł w śniegu, żeby odpocząć. „Pewnie przy tym zasnął i już się nie obudził”. Rodzice stracili w nim żywiciela. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
+W Sieroczynie, niedaleko jakiegoś gospodarstwa, usiadł w śniegu, żeby odpocząć. „Pewnie przy tym zasnął i już się nie obudził”. Rodzice stracili w nim żywiciela. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
 
 ![„Zamarzł na pierwszym obchodzie”](assets/listonosz1900.webp)
 
@@ -184,7 +184,7 @@ W 1919 roku planowano granicę Polski i Niemiec. Już w pierwszym projekcie 
 
 ### Jedna szkoła, dwa wyznania
 
-W 1925 roku mieszkało tu 787 osób, o dwieście więcej niż przed wojną. [48](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W szkole było 96 dzieci: 65 katolickich i 31 ewangelickich. Uczyły się razem. Każde wyznanie miało swojego nauczyciela. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
+W 1925 roku mieszkało tu 787 osób, o dwieście więcej niż przed wojną. [48](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W 1927 roku w szkole było 96 dzieci: 65 katolickich i 31 ewangelickich. Uczyły się razem. Każde wyznanie miało swojego nauczyciela. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
 ### Georg Semrau
 
@@ -306,11 +306,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1897** — Piorun zabija kobietę, dziecko żyje. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_103_264469/page/n1/mode/1up)
 
-**1 XII 1910** — Spis: 578 mieszkańców. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
-
 **16 II 1900** — Listonosz Rost zamarza na pierwszym obchodzie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
 
 **21 X 1904** — Podpalenie. Ginie 39 owiec. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up)
+
+**1 XII 1910** — Spis: 578 mieszkańców. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 **15 VIII 1911** — Upada spółka mięsna przy dworcu. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
 
@@ -455,7 +455,7 @@ Kościół okradziony tej samej nocy, co tutejszy. [46](https://archive.org/deta
 
 Wieś na zachód od Człuchowa. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od dworca do jeziora
 
