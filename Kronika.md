@@ -164,7 +164,11 @@ Skarga na parobków w gazecie „Der Gesellige”. [33](https://archive.org/det
 
 ### Nocny pożar
 
-W sierpniu 1895 roku, przed północą, ogień objął gospodarstwa Rödla i Franza Semraua. U Rödla zginęło 90 owiec, dziesięć świń i sześć koni. Semrau stracił dom, stodoły i całe zebrane zboże. Parobcy ledwie uciekli. Wszystko, co mieli, spłonęło. [36](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_184_158581/page/n1/mode/1up)
+W sierpniu 1895 roku, przed północą, ogień objął gospodarstwa Rödla i Franza Semraua. U Rödla zginęło 90 owiec, dziesięć świń i sześć koni. Semrau stracił dom, stodoły i całe zebrane zboże. Parobcy ledwie uciekli. Wszystko, co mieli, spłonęło. [36](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_184_158581/page/n1/mode/1up) 12 sierpnia żandarm aresztował robotnika ze wsi. Był mocno podejrzany o podpalenie. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_189_257475/page/n4)
+
+### Dziewięć krów na koniczynie
+
+Miesiąc przed pożarem, w lipcu 1895 roku, pastuch nie dopilnował bydła gospodarza Gläskego z wybudowań. Krowy weszły na koniczynę i szybko je wzdęło, wszystkie dziewięć. Jedną z najlepszych trzeba było dobić. Pozostałe z trudem uratowano. Nakłuto im brzuchy, żeby wypuścić gaz. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_171_257453/page/n4)
 
 ### Krata na grób
 
@@ -351,6 +355,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1892** — Wozy w stawie i zamknięty kościół. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
 
 **14 VI 1894** — Landrat pisze o dworcu. [34](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
+
+**VII 1895** — Dziewięć krów na koniczynie. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_171_257453/page/n4)
 
 **VIII 1895** — Nocny pożar u Rödla i Semraua. [36](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_184_158581/page/n1/mode/1up)
 
@@ -865,6 +871,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Thorner Zeitung, 31 III 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1) · DE  
    Majątek Augusthof kupuje Friedrich Bigalke z Chojnic. — Odczyt ze skanu · XII 2026
+
+101. [„Der Gesellige”, Grudziądz, nr 171, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_171_257453/page/n4) · DE  
+   Wiadomość z 22 lipca: bydło na koniczynie — Odczyt ze skanu · XII 2026
+
+102. [„Der Gesellige”, Grudziądz, nr 189, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_189_257475/page/n4) · DE  
+   Wiadomość z Człuchowa z 12 sierpnia: aresztowanie po pożarze — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
