@@ -455,7 +455,7 @@ Kościół okradziony tej samej nocy, co tutejszy. [46](https://archive.org/deta
 
 Wieś na zachód od Człuchowa. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-**Kroniki okolicy** [Człuchów](https://adamzorib.github.io/czluchow/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Człuchów](https://adamzorib.github.io/czluchow/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Płonica](https://adamzorib.github.io/plonica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od dworca do jeziora
 
