@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Małe jezioro w brzezinie
 
-Ględowo leży na wschód od Człuchowa, za jeziorem. Do 1945 roku nazywało się Lichtenhagen. Wieża tutejszego kościoła stoi na dolnej ścianie z polnych kamieni. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [74](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
+Ględowo leży na wschód od [Człuchowa](https://adamzorib.github.io/czluchow/), za jeziorem. Do 1945 roku nazywało się Lichtenhagen. Wieża tutejszego kościoła stoi na dolnej ścianie z polnych kamieni. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [74](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
 
 ### Sołtys Claus
 
@@ -455,7 +455,7 @@ Kościół okradziony tej samej nocy, co tutejszy. [46](https://archive.org/deta
 
 Wieś na zachód od Człuchowa. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
-**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Człuchów](https://adamzorib.github.io/czluchow/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od dworca do jeziora
 
