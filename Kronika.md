@@ -136,7 +136,7 @@ Do wsi chodzono też głosować. Przeciwnicy wyborów z 1876 roku skarżyli si
 
 Hermann Semrau był właścicielem dóbr i naczelnikiem okręgu. [31](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=299) Na początku 1889 roku stanął na czele związku czterech wsi, który miał wspólnie kupować nasiona i nawozy. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) W maju umarł w uzdrowisku Oeynhausen, dokąd pojechał się leczyć. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85053) W sierpniu, na zebraniu powiatowym, wszyscy wstali z miejsc, żeby go uczcić. Albert Semrau został wtedy posłem na sejmik i rozjemcą, czyli godził sąsiadów, zanim poszli do sądu. [28](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85115)
 
-W tym samym roku maturę w Chojnicach zdał Theodor Otto, syn właściciela majątku ze wsi. Wybrał teologię. [30](https://www.digitale-sammlungen.de/de/view/bsb11489993?page=40)
+W tym samym roku maturę w Chojnicach zdał Theodor Otto, syn właściciela majątku ze wsi. Wybrał teologię. [30](https://www.digitale-sammlungen.de/de/view/bsb11489993?page=40) [85](https://archive.org/details/kpbc.umk.pl.577_konitz_konigliches_1890_210156/page/n39)
 
 ### Jak grzyby po deszczu
 
@@ -181,6 +181,12 @@ W nocy na 21 października 1904 roku szesnastoletni chłopak, oddany tu na sł
 ### Pięć kościołów w jedną noc
 
 Paul Rettke w ciągu jednej nocy okradł pięć kościołów: w Człuchowie, [Jęcznikach](https://adamzorib.github.io/jeczniki/), [Rychnowach](https://adamzorib.github.io/rychnowy/), Lichtenhagen i [Wierzchowie](https://adamzorib.github.io/wierzchowo/). W koszu w jego berlińskim mieszkaniu znaleziono dużo skradzionych rzeczy, także złotych i srebrnych. Twierdził, że dał mu je na przechowanie ślusarz Müller. Takiego ślusarza nie znaleziono. Sąd w Chojnicach dał mu pięć lat. Znamy tę sprawę z niemieckiej gazety wydawanej w Pensylwanii w 1915 roku. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
+
+### Bez egzaminu ustnego
+
+Alexius i Franz Paulusowie, synowie nauczyciela z Ględowa, urodzili się tu w 1888 i 1889 roku. Obaj zdali maturę w Chojnicach i obu zwolniono z egzaminu ustnego. Alexius wybrał w 1907 roku teologię, a Franz dwa lata później filologię. [83](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) [84](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333/page/n16)
+
+Johannes Dobrindt, syn gospodarza, zaczynał w [Debrznie](https://adamzorib.github.io/debrzno/). W 1907 roku zdał maturę w Chojnicach i wybrał medycynę. [86](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n12) [87](https://archive.org/details/kpbc.umk.pl.594_konitz_konigliches_1908_001_213325/page/n18)
 
 ## 1918–1945 · Szkoła i rysunek
 
@@ -767,6 +773,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Otto Gehrke, ur. we IX 1907, Lichtenhagen; Berlin, III 1945. — Odczyt ze skanu · XII 2026
+
+83. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1907](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) · DE  
+   S. 22: maturzyści, marzec 1907. — Odczyt ze skanu · XII 2026
+
+84. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1909](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333/page/n16) · DE  
+   S. 17: maturzyści, wrzesień 1908 i Wielkanoc 1909. — Odczyt ze skanu · XII 2026
+
+85. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1890](https://archive.org/details/kpbc.umk.pl.577_konitz_konigliches_1890_210156/page/n39) · DE  
+   S. 40: maturzyści, jesień 1889 i Wielkanoc 1890. — Odczyt ze skanu · XII 2026
+
+86. [Program progimnazjum w Debrznie (Pr. Friedland), 1898](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n12) · DE  
+   S. 13: dalszy ciąg spisu uczniów z roku szkolnego 1897/98. — Odczyt ze skanu · XII 2026
+
+87. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1908](https://archive.org/details/kpbc.umk.pl.594_konitz_konigliches_1908_001_213325/page/n18) · DE  
+   S. 19: maturzyści, wrzesień 1907 i luty 1908. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
