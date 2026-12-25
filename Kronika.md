@@ -130,6 +130,8 @@ Landrat tłumaczy, czyj jest dworzec. Druk sejmowy z 1895 roku. [34](https://w
 
 August Conrad skończył seminarium nauczycielskie w Grudziądzu w 1843 roku. W 1887 roku miał 63 lata i uczył we wsi sam 98 dzieci. Szkoła była katolicka. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
+17 kwietnia 1894 roku zebrali się nauczyciele z okręgu, najpewniej w szkole w Ględowie. Miejsca gazeta nie podała. Hannemann z [Jęcznik Wielkich](https://adamzorib.github.io/jeczniki/) poprowadził dla nich pokazową lekcję. Uczył chłopców z Ględowa czterech sposobów szczepienia drzew owocowych. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4)
+
 ### Trzeci raz w tym roku
 
 We wrześniu 1886 roku w ogrodzie Platha pod wsią róża zakwitła trzeci raz w roku. Obok stały w kwiecie wiśnie. Gazeta tłumaczyła to upałem. [24](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_221_139730)
@@ -183,6 +185,10 @@ W maju 1897 roku piorun uderzył na drodze w starszą kobietę o nazwisku Se
 ![Cztery wiersze](assets/piorun1897.webp)
 
 Notatka w gazecie „Der Gesellige”. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_103_264469/page/n1/mode/1up)
+
+### Dwie klasy
+
+24 października 1898 roku uroczyście otwarto w Ględowie nową szkołę. Miała dwie klasy. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_251_259312/page/n2) Jedenaście lat wcześniej wieś miała jedną klasę, a w niej 98 dzieci. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
 ### Pierwszy obchód
 
@@ -363,6 +369,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1897** — Piorun zabija kobietę, dziecko żyje. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_103_264469/page/n1/mode/1up)
 
 **10 VI 1897** — Dyplom za kratę na grób. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1)
+
+**24 X 1898** — Otwarcie nowej szkoły z dwiema klasami. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_251_259312/page/n2)
 
 **16 II 1900** — Listonosz Rost zamarza na pierwszym obchodzie. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
 
@@ -877,6 +885,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 102. [„Der Gesellige”, Grudziądz, nr 189, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_189_257475/page/n4) · DE  
    Wiadomość z Człuchowa z 12 sierpnia: aresztowanie po pożarze — Odczyt ze skanu · XII 2026
+
+103. [„Der Gesellige”, Grudziądz, nr 92, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4) · DE  
+   Wiadomość z Chojnic z 17 kwietnia: konferencja nauczycieli, lekcja z chłopcami ze szkoły w Ględowie — Odczyt ze skanu · XII 2026
+
+104. [„Der Gesellige”, Grudziądz, nr 251, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_251_259312/page/n2) · DE  
+   Wiadomość z Człuchowa z 24 października: otwarcie szkoły w Ględowie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
