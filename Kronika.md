@@ -108,7 +108,7 @@ List inspektora Ammona o znaleziskach. Druk z 1881 roku. [22](https://www.dig
 
 Inspektor sądził, że to groby chrześcijan. [22](https://www.digitale-sammlungen.de/de/view/bsb11575735?page=147) Ile miały lat, nie napisał. Srebro trafiło do muzeum w Gdańsku. Była tam bransoleta spleciona ze srebrnych drutów i cztery ozdobne kolczyki. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10106_300.253496834/page/n65)
 
-W 1938 roku zajął się nimi archeolog La Baume. Uznał, że srebro na pewno nie leżało w grobach, choć tak myślał przed nim inny badacz. Był to najpewniej skarb. Takie ozdoby ukrywano między X a XII wiekiem. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10106_300.253496834/page/n65) Srebro było więc dużo starsze niż dokument sołtysa Clausa.
+W 1938 roku zajął się nimi archeolog La Baume. Uznał, że srebro na pewno nie leżało w grobach, choć tak myśleli przed nim inni badacze. Był to najpewniej skarb. Takie ozdoby ukrywano między X a XII wiekiem. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10106_300.253496834/page/n65) Srebro było więc dużo starsze niż dokument sołtysa Clausa.
 
 ### Czyj jest dworzec?
 
