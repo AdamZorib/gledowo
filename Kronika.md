@@ -4,7 +4,11 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Małe jezioro w brzezinie
 
-Ględowo leży na wschód od [Człuchowa](https://adamzorib.github.io/czluchow/), za jeziorem. Do 1945 roku nazywało się Lichtenhagen. Wieża tutejszego kościoła stoi na dolnej ścianie z polnych kamieni. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [74](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
+Ględowo leży na wschód od [Człuchowa](https://adamzorib.github.io/czluchow/), za jeziorem. Do 1945 roku nazywało się Lichtenhagen. Wieża tutejszego kościoła stoi na dolnej ścianie z polnych kamieni. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [75](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
+
+### Szesnaście dawnych osad
+
+W Ględowie archeolodzy znają szesnaście dawnych osad. Aż trzynaście to osady kultury łużyckiej. Tak archeolodzy nazywają ludzi, którzy żyli tu w epoce brązu i na początku epoki żelaza. [80](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ### Sołtys Claus
 
@@ -16,7 +20,7 @@ Dokument sołtysa Clausa. Druk z 1921 roku. [1](https://polona.pl/preview/f931
 
 ### Jezioro z dokładnym adresem
 
-Claus dostał jeszcze coś. Mógł łowić „w małym jeziorku, które leży na ich polu, w brzezinie, i styka się ze Slochowem”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Slochow to najpewniej duże jezioro człuchowskie, na północ od wsi. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Claus dostał jeszcze coś. Mógł łowić „w małym jeziorku, które leży na ich polu, w brzezinie, i styka się ze Slochowem”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Slochow to najpewniej duże jezioro człuchowskie, na północ od wsi. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Trzy dni w roku
 
@@ -28,7 +32,7 @@ Gospodarze płacili z każdego łanu pół [grzywny](https://adamzorib.github.i
 
 W 1570 roku wieś miała kościół, karczmę i dwóch rzemieślników. Uprawiano 44 łany, a cztery należały do księdza. O pustych rejestr nie wspomina. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up)
 
-W tym samym roku starosta Stanisław Latalski oddał parafię w Człuchowie ewangelickiemu kaznodziei Janowi Elhardowi. Dołożył mu sześć wiejskich kościołów, także ten w Lichtenhagen. [4](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854) Na początku XVII wieku katolicy je odzyskali. Jedni autorzy podają rok 1609, inni 1617. [5](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) [73](http://archiwum.ugczluchow.pl/rys-historyczny-gledowo.html)
+W tym samym roku starosta Stanisław Latalski oddał parafię w Człuchowie ewangelickiemu kaznodziei Janowi Elhardowi. Dołożył mu sześć wiejskich kościołów, także ten w Lichtenhagen. [4](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854) Na początku XVII wieku katolicy je odzyskali. Jedni autorzy podają rok 1609, inni 1617. [5](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) [74](http://archiwum.ugczluchow.pl/rys-historyczny-gledowo.html)
 
 ### Młynarz z psami
 
@@ -40,7 +44,7 @@ Umowa z młynarzem. Druk z 1935 roku. [8](https://polona.pl/preview/8a39be14-
 
 ### Dietrich i Semrau
 
-W 1618 roku było dwóch sołtysów, Dietrich i Semrau. [2](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=161) Drugie nazwisko warto zapamiętać. Trzysta lat później gminą nadal kierował Semrau. [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/) Czy to jedna rodzina, nie udało się sprawdzić.
+W 1618 roku było dwóch sołtysów, Dietrich i Semrau. [2](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=161) Drugie nazwisko warto zapamiętać. Trzysta lat później gminą nadal kierował Semrau. [52](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/) Czy to jedna rodzina, nie udało się sprawdzić.
 
 ### Kto został po wojnie
 
@@ -104,17 +108,17 @@ Inspektor sądził, że to groby chrześcijan. [22](https://www.digitale-sammlun
 
 ### Czyj jest dworzec?
 
-Dworzec w Człuchowie postawiono przy tej samej szosie. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0260_NDIGCZAS042923_103066690) Tylko że ziemia pod nim należała do gminy Lichtenhagen. Na papierze ludzie mieszkający na dworcu byli więc mieszkańcami wsi. W 1885 roku było ich czternaścioro, dziesięć lat później trzydzieścioro troje. [42](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [43](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+Dworzec w Człuchowie postawiono przy tej samej szosie. [21](https://archive.org/details/jbc.bj.uj.edu.pl.0260_NDIGCZAS042923_103066690) Tylko że ziemia pod nim należała do gminy Lichtenhagen. Na papierze ludzie mieszkający na dworcu byli więc mieszkańcami wsi. W 1885 roku było ich czternaścioro, dziesięć lat później trzydzieścioro troje. [43](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [44](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
-W 1894 roku landrat napisał, że nikt, kto widzi to miejsce, nie wpadłby na taki pomysł. Do wsi było ponad dwa kilometry. Dlatego ludzie z dworca głosowali w mieście, a nie we wsi. [33](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45) W spisie z 1905 roku dworca już we wsi nie ma. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+W 1894 roku landrat napisał, że nikt, kto widzi to miejsce, nie wpadłby na taki pomysł. Do wsi było ponad dwa kilometry. Dlatego ludzie z dworca głosowali w mieście, a nie we wsi. [34](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45) W spisie z 1905 roku dworca już we wsi nie ma. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 ![„Nikt, kto widzi to miejsce…”](assets/dworzec1894.webp)
 
-Landrat tłumaczy, czyj jest dworzec. Druk sejmowy z 1895 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
+Landrat tłumaczy, czyj jest dworzec. Druk sejmowy z 1895 roku. [34](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
 
 ### Od 1843 roku
 
-August Conrad skończył seminarium nauczycielskie w Grudziądzu w 1843 roku. W 1887 roku miał 63 lata i uczył we wsi sam 98 dzieci. Szkoła była katolicka. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+August Conrad skończył seminarium nauczycielskie w Grudziądzu w 1843 roku. W 1887 roku miał 63 lata i uczył we wsi sam 98 dzieci. Szkoła była katolicka. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
 ### Trzeci raz w tym roku
 
@@ -122,73 +126,75 @@ We wrześniu 1886 roku w ogrodzie Platha pod wsią róża zakwitła trzeci raz
 
 ### Dwa kilometry pieszo
 
-W połowie sierpnia 1888 roku po ulewach zawalił się pod wsią most kolejowy. Pociągi osobowe nie mogły przejechać. Podróżni z Chojnic i Człuchowa wysiadali i szli ponad dwa kilometry do pociągu po drugiej stronie. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282692/page/n2/mode/1up)
+W połowie sierpnia 1888 roku po ulewach zawalił się pod wsią most kolejowy. Pociągi osobowe nie mogły przejechać. Podróżni z Chojnic i Człuchowa wysiadali i szli ponad dwa kilometry do pociągu po drugiej stronie. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282692/page/n2/mode/1up)
 
 ### Głosowanie na piechotę
 
-Do wsi chodzono też głosować. Przeciwnicy wyborów z 1876 roku skarżyli się, że ludzie z Rychnów musieli iść do lokalu przez obcy okręg. Landrat wyjaśnił, że to nieprawda. Pola Rychnów, Lichtenhagen i Jęcznik stykają się ze sobą, a Lichtenhagen leży w środku. [23](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) W 1894 roku katolicka gazeta narzekała, że nie przysłano tu kart do głosowania na partię Centrum. „Stoją wyborcy i nie wiedzą, co albo kogo mają wybrać”. Wszyscy głosują więc na antysemitę Moscha, pisała. Redakcja innej katolickiej gazety uznała to za przesadę. [34](https://www.digitale-sammlungen.de/de/view/bsb11459153?page=429)
+Do wsi chodzono też głosować. Przeciwnicy wyborów z 1876 roku skarżyli się, że ludzie z Rychnów musieli iść do lokalu przez obcy okręg. Landrat wyjaśnił, że to nieprawda. Pola Rychnów, Lichtenhagen i Jęcznik stykają się ze sobą, a Lichtenhagen leży w środku. [23](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) W 1894 roku katolicka gazeta narzekała, że nie przysłano tu kart do głosowania na partię Centrum. „Stoją wyborcy i nie wiedzą, co albo kogo mają wybrać”. Wszyscy głosują więc na antysemitę Moscha, pisała. Redakcja innej katolickiej gazety uznała to za przesadę. [35](https://www.digitale-sammlungen.de/de/view/bsb11459153?page=429)
 
 ### Hermann Semrau
 
-Hermann Semrau był właścicielem dóbr i naczelnikiem okręgu. [30](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=299) Na początku 1889 roku stanął na czele związku czterech wsi, który miał wspólnie kupować nasiona i nawozy. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) W maju umarł w uzdrowisku Oeynhausen, dokąd pojechał się leczyć. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85053) W sierpniu, na zebraniu powiatowym, wszyscy wstali z miejsc, żeby go uczcić. Albert Semrau został wtedy posłem na sejmik i rozjemcą, czyli godził sąsiadów, zanim poszli do sądu. [28](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85115)
+Hermann Semrau był właścicielem dóbr i naczelnikiem okręgu. [31](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=299) Na początku 1889 roku stanął na czele związku czterech wsi, który miał wspólnie kupować nasiona i nawozy. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) W maju umarł w uzdrowisku Oeynhausen, dokąd pojechał się leczyć. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85053) W sierpniu, na zebraniu powiatowym, wszyscy wstali z miejsc, żeby go uczcić. Albert Semrau został wtedy posłem na sejmik i rozjemcą, czyli godził sąsiadów, zanim poszli do sądu. [28](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85115)
+
+W tym samym roku maturę w Chojnicach zdał Theodor Otto, syn właściciela majątku ze wsi. Wybrał teologię. [30](https://www.digitale-sammlungen.de/de/view/bsb11489993?page=40)
 
 ### Jak grzyby po deszczu
 
 W listopadzie 1889 roku dwaj przedsiębiorcy z Darłowa budowali przy dworcu tartak parowy. Gazeta napisała, że takie tartaki rosną tu „jak grzyby z ziemi”. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85224)
 
-Działała tam też spółdzielnia rzeźników. Latem 1910 roku oszust zamówił w niej 25 funtów smalcu i 25 funtów słoniny. Kierownik mówił w sądzie, że zaufał, bo firma miała długą nazwę, a list był stanowczy. Smalec sprzedano potem taniej, niż kosztował. Sprawa wyszła na procesie w lipcu 1911 roku. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) W sierpniu 1911 roku upadła spółka mięsna przy dworcu, Ostdeutsche Fleisch-Industrie. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
+Działała tam też spółdzielnia rzeźników. Latem 1910 roku oszust zamówił w niej 25 funtów smalcu i 25 funtów słoniny. Kierownik mówił w sądzie, że zaufał, bo firma miała długą nazwę, a list był stanowczy. Smalec sprzedano potem taniej, niż kosztował. Sprawa wyszła na procesie w lipcu 1911 roku. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) W sierpniu 1911 roku upadła spółka mięsna przy dworcu, Ostdeutsche Fleisch-Industrie. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
 
 ### Wozy w stawie
 
-Jesienią 1892 roku parobcy bawili się po swojemu. Wieczorami krzyczeli na drodze, wyjmowali z zawiasów bramy i wpychali gospodarskie wozy do stawu. W październiku weszli na chór w czasie różańca i zagłuszyli modlitwę ulicznymi piosenkami. Nabożeństwo przerwano, a kościół zamknięto. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
+Jesienią 1892 roku parobcy bawili się po swojemu. Wieczorami krzyczeli na drodze, wyjmowali z zawiasów bramy i wpychali gospodarskie wozy do stawu. W październiku weszli na chór w czasie różańca i zagłuszyli modlitwę ulicznymi piosenkami. Nabożeństwo przerwano, a kościół zamknięto. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
 
 ![Wozy, bramy i różaniec](assets/wozywstawie1892.webp)
 
-Skarga na parobków w gazecie „Der Gesellige”. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
+Skarga na parobków w gazecie „Der Gesellige”. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
 
 ### Nocny pożar
 
-W sierpniu 1895 roku, przed północą, ogień objął gospodarstwa Rödla i Franza Semraua. U Rödla zginęło 90 owiec, dziesięć świń i sześć koni. Semrau stracił dom, stodoły i całe zebrane zboże. Parobcy ledwie uciekli. Wszystko, co mieli, spłonęło. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_184_158581/page/n1/mode/1up)
+W sierpniu 1895 roku, przed północą, ogień objął gospodarstwa Rödla i Franza Semraua. U Rödla zginęło 90 owiec, dziesięć świń i sześć koni. Semrau stracił dom, stodoły i całe zebrane zboże. Parobcy ledwie uciekli. Wszystko, co mieli, spłonęło. [36](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_184_158581/page/n1/mode/1up)
 
 ### Dziecko
 
-W maju 1897 roku piorun uderzył na drodze w starszą kobietę o nazwisku Semrau. Zginęła na miejscu. Na ręku niosła dziecko. Odrzuciło je o kilka stóp. Było ogłuszone, ale całe. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_103_264469/page/n1/mode/1up)
+W maju 1897 roku piorun uderzył na drodze w starszą kobietę o nazwisku Semrau. Zginęła na miejscu. Na ręku niosła dziecko. Odrzuciło je o kilka stóp. Było ogłuszone, ale całe. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_103_264469/page/n1/mode/1up)
 
 ![Cztery wiersze](assets/piorun1897.webp)
 
-Notatka w gazecie „Der Gesellige”. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_103_264469/page/n1/mode/1up)
+Notatka w gazecie „Der Gesellige”. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_103_264469/page/n1/mode/1up)
 
 ### Pierwszy obchód
 
-Rost miał dziewiętnaście lat i był czeladnikiem szewskim. W piątek 16 lutego 1900 roku pierwszy raz szedł jako listonosz do pomocy. Trasa wiodła z Człuchowa przez Lichtenhagen, [Dębnicę](https://adamzorib.github.io/debnica/) i [Sieroczyn](https://adamzorib.github.io/sieroczyn/#listonosz), wtedy Buschwinkel, z powrotem do miasta, około dwunastu kilometrów. Była śnieżyca. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up) [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_043_163308/page/n2/mode/1up)
+Rost miał dziewiętnaście lat i był czeladnikiem szewskim. W piątek 16 lutego 1900 roku pierwszy raz szedł jako listonosz do pomocy. Trasa wiodła z Człuchowa przez Lichtenhagen, [Dębnicę](https://adamzorib.github.io/debnica/) i [Sieroczyn](https://adamzorib.github.io/sieroczyn/#listonosz), wtedy Buschwinkel, z powrotem do miasta, około dwunastu kilometrów. Była śnieżyca. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up) [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_043_163308/page/n2/mode/1up)
 
-W Sieroczynie, niedaleko jakiegoś gospodarstwa, usiadł w śniegu, żeby odpocząć. „Pewnie przy tym zasnął i już się nie obudził”. Rodzice stracili w nim żywiciela. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
+W Sieroczynie, niedaleko jakiegoś gospodarstwa, usiadł w śniegu, żeby odpocząć. „Pewnie przy tym zasnął i już się nie obudził”. Rodzice stracili w nim żywiciela. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
 
 ![„Zamarzł na pierwszym obchodzie”](assets/listonosz1900.webp)
 
-Notatka z Człuchowa w toruńskiej gazecie. [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_043_163308/page/n2/mode/1up)
+Notatka z Człuchowa w toruńskiej gazecie. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_043_163308/page/n2/mode/1up)
 
 ### Trzydzieści dziewięć owiec
 
-W nocy na 21 października 1904 roku szesnastoletni chłopak, oddany tu na służbę przez opiekę z Gdańska, podpalił stodołę gospodarza. Podobno mścił się za to, jak go traktowano. Spłonęło 39 owiec, osiem gęsi, dwoje sań i całe zboże. Sąd dał mu trzy lata i cztery miesiące. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up)
+W nocy na 21 października 1904 roku szesnastoletni chłopak, oddany tu na służbę przez opiekę z Gdańska, podpalił stodołę gospodarza. Podobno mścił się za to, jak go traktowano. Spłonęło 39 owiec, osiem gęsi, dwoje sań i całe zboże. Sąd dał mu trzy lata i cztery miesiące. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up)
 
 ### Pięć kościołów w jedną noc
 
-Paul Rettke w ciągu jednej nocy okradł pięć kościołów: w Człuchowie, [Jęcznikach](https://adamzorib.github.io/jeczniki/), [Rychnowach](https://adamzorib.github.io/rychnowy/), Lichtenhagen i [Wierzchowie](https://adamzorib.github.io/wierzchowo/). W koszu w jego berlińskim mieszkaniu znaleziono dużo skradzionych rzeczy, także złotych i srebrnych. Twierdził, że dał mu je na przechowanie ślusarz Müller. Takiego ślusarza nie znaleziono. Sąd w Chojnicach dał mu pięć lat. Znamy tę sprawę z niemieckiej gazety wydawanej w Pensylwanii w 1915 roku. [46](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
+Paul Rettke w ciągu jednej nocy okradł pięć kościołów: w Człuchowie, [Jęcznikach](https://adamzorib.github.io/jeczniki/), [Rychnowach](https://adamzorib.github.io/rychnowy/), Lichtenhagen i [Wierzchowie](https://adamzorib.github.io/wierzchowo/). W koszu w jego berlińskim mieszkaniu znaleziono dużo skradzionych rzeczy, także złotych i srebrnych. Twierdził, że dał mu je na przechowanie ślusarz Müller. Takiego ślusarza nie znaleziono. Sąd w Chojnicach dał mu pięć lat. Znamy tę sprawę z niemieckiej gazety wydawanej w Pensylwanii w 1915 roku. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
 ## 1918–1945 · Szkoła i rysunek
 
 ### Po której stronie
 
-W 1919 roku planowano granicę Polski i Niemiec. Już w pierwszym projekcie biegła na wschód od wsi. [47](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) Lichtenhagen zostało w Niemczech.
+W 1919 roku planowano granicę Polski i Niemiec. Już w pierwszym projekcie biegła na wschód od wsi. [48](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) Jęczniki i [Nieżywięć](https://adamzorib.github.io/niezywiec/) miały być wtedy w Polsce, więc granica szłaby tuż za polami. [48](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) Lichtenhagen zostało w Niemczech.
 
 ### Jedna szkoła, dwa wyznania
 
-W 1925 roku mieszkało tu 787 osób, o dwieście więcej niż przed wojną. [48](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W 1927 roku w szkole było 96 dzieci: 65 katolickich i 31 ewangelickich. Uczyły się razem. Każde wyznanie miało swojego nauczyciela. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
+W 1925 roku mieszkało tu 787 osób, o dwieście więcej niż przed wojną. [49](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W 1927 roku w szkole było 96 dzieci: 65 katolickich i 31 ewangelickich. Uczyły się razem. Każde wyznanie miało swojego nauczyciela. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
 ### Georg Semrau
 
-Kalendarze powiatowe na lata 1927, 1928, 1931 i 1932 podają tego samego wójta: Georg Semrau. [50](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/141/) [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/)
+Kalendarze powiatowe na lata 1927, 1928, 1931 i 1932 podają tego samego wójta: Georg Semrau. [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/141/) [52](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/)
 
 ### Wieża
 
@@ -196,63 +202,69 @@ Cztery łany dla księdza są już w dokumencie z 1376 roku. [1](https://polo
 
 ![Kościół piórkiem](assets/kosciolrysunek1937.webp)
 
-Rysunek z kalendarza powiatu wałeckiego. Podpisu autora nie da się odczytać. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1937_300.207911863/page/n6/mode/1up)
+Rysunek z kalendarza powiatu wałeckiego. Podpisu autora nie da się odczytać. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1937_300.207911863/page/n6/mode/1up)
 
-W 1887 roku napisano, że wieża jest z cegły. [25](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Dziś tynk na dole odpadł albo go zbito i widać polne kamienie. [74](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo) Kościół wyremontowano i poświęcono na nowo w 1959 roku. [73](http://archiwum.ugczluchow.pl/rys-historyczny-gledowo.html)
+W 1887 roku napisano, że wieża jest z cegły. [25](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Dziś tynk na dole odpadł albo go zbito i widać polne kamienie. [75](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo) Kościół wyremontowano i poświęcono na nowo w 1959 roku. [74](http://archiwum.ugczluchow.pl/rys-historyczny-gledowo.html)
 
 ![Kamień pod tynkiem](assets/wieza2025.webp)
 
-Dolna część wieży bez tynku. Fot. Januszk57, CC BY-SA 4.0, Wikimedia Commons, kadr przycięty. [74](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
+Dolna część wieży bez tynku. Fot. Januszk57, CC BY-SA 4.0, Wikimedia Commons, kadr przycięty. [75](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
 
 ### 1945
 
-Relacji o tym, co działo się tu w 1945 roku, nie znaleźliśmy. Wiemy, że w 1973 roku stał we wsi obelisk o walkach. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) W 2006 roku sołtys Jan Mielnik wykopał w swoim gospodarstwie pocisk artyleryjski, 120 milimetrów. Przeleżał w ziemi ponad sześćdziesiąt lat. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589)
+Relacji o tym, co działo się tu w 1945 roku, nie znaleźliśmy. Wiemy, że w 1973 roku stał we wsi obelisk o walkach. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) W 2006 roku sołtys Jan Mielnik wykopał w swoim gospodarstwie pocisk artyleryjski, 120 milimetrów. Przeleżał w ziemi ponad sześćdziesiąt lat. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589)
 
 ## Od 1945 · Puste silosy, pełny stadion
 
 ### Nowa nazwa, nowi ludzie
 
-W 1947 roku ogłoszono nazwę Ględowo. [55](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) We wrześniu mieszkało tu 35 rodzin polskich i dwanaście ukraińskich, wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [54](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+W 1947 roku ogłoszono nazwę Ględowo. [56](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) We wrześniu mieszkało tu 35 rodzin polskich i dwanaście ukraińskich, wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [55](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 ### List rolnika
 
-W 1965 roku rolnik Kazimierz Adwent napisał do gazety. „W naszej wsi silosów jest wiele, ale świecą pustką”. Gospodarze mówili, że nie mają co kisić. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043) Dwadzieścia lat później Zofia i Kazimierz Adwentowie dostali srebrny medal „Za zasługi dla obronności kraju”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3452)
+W 1965 roku rolnik Kazimierz Adwent napisał do gazety. „W naszej wsi silosów jest wiele, ale świecą pustką”. Gospodarze mówili, że nie mają co kisić. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043) Dwadzieścia lat później Zofia i Kazimierz Adwentowie dostali srebrny medal „Za zasługi dla obronności kraju”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3452)
 
 ### Znowu kuźnia
 
-W 1985 roku w dawnej kuźni działała stolarnia spółdzielni inwalidów. Pracowały w niej dwie osoby. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373)
+W 1985 roku w dawnej kuźni działała stolarnia spółdzielni inwalidów. Pracowały w niej dwie osoby. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373)
 
 ### Dwa złote
 
-W 1970 roku czytelniczka zapytała, dlaczego dziecko płaci za autobus do Człuchowa tyle co dorosły. Odpowiedziano, że dwa złote to najniższa opłata. Połowy z niej nie ma. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70451)
+W 1970 roku czytelniczka zapytała, dlaczego dziecko płaci za autobus do Człuchowa tyle co dorosły. Odpowiedziano, że dwa złote to najniższa opłata. Połowy z niej nie ma. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70451)
 
 ### Skrzaty
 
-W 1989 roku zuchy z drużyny „Skrzaty” wygrały przegląd śpiewających szóstek. Ich program nazywał się „Zdobywamy galaktykę”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978)
+W 1989 roku zuchy z drużyny „Skrzaty” wygrały przegląd śpiewających szóstek. Ich program nazywał się „Zdobywamy galaktykę”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978)
 
 ### Biuro zajęte
 
-Pierwsza spółdzielnia rolnicza, „Zorza”, rozwiązała się w latach pięćdziesiątych. [56](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6) Następna powstała w 1970 roku. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71545) We wrześniu 2001 roku jej biuro zajęły kobiety, zwolnione z firmy Agrofruit. Firma była im winna pieniądze za ponad dwa miesiące. „Nie wyjdziemy stąd”, powiedziały gazecie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
+Pierwsza spółdzielnia rolnicza, „Zorza”, rozwiązała się w latach pięćdziesiątych. [57](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6) Następna powstała w 1970 roku. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71545) We wrześniu 2001 roku jej biuro zajęły kobiety, zwolnione z firmy Agrofruit. Firma była im winna pieniądze za ponad dwa miesiące. „Nie wyjdziemy stąd”, powiedziały gazecie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
 
 ### Święto Młodości
 
-Od 1996 roku wieś ma w lipcu Święto Młodości. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) W 2005 roku lał deszcz, a bawiono się do nocy. Do losów na loterii stała długa kolejka. Wygrać można było rower, słodycze i olej napędowy. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81946)
+Od 1996 roku wieś ma w lipcu Święto Młodości. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) W 2005 roku lał deszcz, a bawiono się do nocy. Do losów na loterii stała długa kolejka. Wygrać można było rower, słodycze i olej napędowy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81946)
 
 ### 55 minut
 
-We wrześniu 2002 roku około 250 osób ruszyło z Człuchowa do sanktuarium w Zamartem. Była to pierwsza taka pielgrzymka. Cztery kilometry do Ględowa przeszli w 55 minut. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
+We wrześniu 2002 roku około 250 osób ruszyło z Człuchowa do sanktuarium w Zamartem. Była to pierwsza taka pielgrzymka. Cztery kilometry do Ględowa przeszli w 55 minut. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
 ### Dżentelmeni
 
-W lipcu 2006 roku, na Święcie Młodości, oldboje Znicza Ględowo zagrali z pierwszoligowymi piłkarkami Victorii Sianów. Prowadzili 6:2, a skończyło się 6:6. „Pod koniec meczu robiliśmy wszystko, żeby doprowadzić do remisu”, śmiał się jeden z nich. W rzutach karnych wygrały kobiety, 5:4. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626) Dwa lata później gazeta wciąż pisała, że piłkarze „okazali się dżentelmenami”. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500)
+W lipcu 2006 roku, na Święcie Młodości, oldboje Znicza Ględowo zagrali z pierwszoligowymi piłkarkami Victorii Sianów. Prowadzili 6:2, a skończyło się 6:6. „Pod koniec meczu robiliśmy wszystko, żeby doprowadzić do remisu”, śmiał się jeden z nich. W rzutach karnych wygrały kobiety, 5:4. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626) Dwa lata później gazeta wciąż pisała, że piłkarze „okazali się dżentelmenami”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500)
+
+Na tym samym festynie dwaj garncarze z Człuchowa pomagali każdemu, kto chciał zrobić własny dzbanek. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
 
 ### Rodzice na scenie
 
-W czerwcu 2010 roku rodzice przedszkolaków zagrali dla dzieci „Czerwonego Kapturka”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
+W czerwcu 2010 roku rodzice przedszkolaków zagrali dla dzieci „Czerwonego Kapturka”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
 
 ### Wieś rośnie
 
-W 1939 roku mieszkało tu 708 osób. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) W 2002 roku 637, a w 2021 roku 727. [77](https://www.polskawliczbach.pl/wies_Gledowo) Do kościoła wchodzi się trzy stopnie w dół. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
+W 1939 roku mieszkało tu 708 osób. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) W 2002 roku 637, a w 2021 roku 727. [78](https://www.polskawliczbach.pl/wies_Gledowo) Do kościoła wchodzi się trzy stopnie w dół. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
+
+Przy drodze stoi murowana kapliczka z 1862 roku. W wykazie zabytków gminy jest też drewniany dom z pierwszej połowy XIX wieku. [80](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
+W 2025 roku gmina odnowiła zabytkowy budynek, w którym działa przedszkole. Oczyszczono cegłę, dorobiono zniszczone ozdoby i położono nowy dach. [81](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf)
 
 ## Kalendarium
 
@@ -292,55 +304,55 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1886** — Róża kwitnie trzeci raz w roku. [24](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_221_139730)
 
-**VIII 1888** — Zawala się most kolejowy. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282692/page/n2/mode/1up)
+**VIII 1888** — Zawala się most kolejowy. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282692/page/n2/mode/1up)
 
 **28 V 1889** — Umiera Hermann Semrau, właściciel dóbr. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85053)
 
 **XI 1889** — Budowa tartaku przy dworcu. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85224)
 
-**X 1892** — Wozy w stawie i zamknięty kościół. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
+**X 1892** — Wozy w stawie i zamknięty kościół. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
 
-**14 VI 1894** — Landrat pisze o dworcu. [33](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
+**14 VI 1894** — Landrat pisze o dworcu. [34](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
 
-**VIII 1895** — Nocny pożar u Rödla i Semraua. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_184_158581/page/n1/mode/1up)
+**VIII 1895** — Nocny pożar u Rödla i Semraua. [36](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_184_158581/page/n1/mode/1up)
 
-**V 1897** — Piorun zabija kobietę, dziecko żyje. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_103_264469/page/n1/mode/1up)
+**V 1897** — Piorun zabija kobietę, dziecko żyje. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_103_264469/page/n1/mode/1up)
 
-**16 II 1900** — Listonosz Rost zamarza na pierwszym obchodzie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
+**16 II 1900** — Listonosz Rost zamarza na pierwszym obchodzie. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
 
-**21 X 1904** — Podpalenie. Ginie 39 owiec. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up)
+**21 X 1904** — Podpalenie. Ginie 39 owiec. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up)
 
-**1 XII 1910** — Spis: 578 mieszkańców. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+**1 XII 1910** — Spis: 578 mieszkańców. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-**15 VIII 1911** — Upada spółka mięsna przy dworcu. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
+**15 VIII 1911** — Upada spółka mięsna przy dworcu. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
 
-**1915** — Gazeta z Pensylwanii pisze o włamaniach. [46](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
+**1915** — Gazeta z Pensylwanii pisze o włamaniach. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
-**1927** — W szkole uczy się 96 dzieci. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
+**1927** — W szkole uczy się 96 dzieci. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
-**1937** — Rysunek kościoła w kalendarzu. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1937_300.207911863/page/n6/mode/1up)
+**1937** — Rysunek kościoła w kalendarzu. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1937_300.207911863/page/n6/mode/1up)
 
-**14 IX 1947** — 35 rodzin polskich i 12 ukraińskich. [54](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 35 rodzin polskich i 12 ukraińskich. [55](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**XI 1965** — List Kazimierza Adwenta. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043)
+**XI 1965** — List Kazimierza Adwenta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043)
 
-**IV 1970** — Pytanie o bilet za dwa złote. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70451)
+**IV 1970** — Pytanie o bilet za dwa złote. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70451)
 
-**IV 1973** — Młodzież porządkuje skwer przy obelisku. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597)
+**IV 1973** — Młodzież porządkuje skwer przy obelisku. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597)
 
-**IV 1989** — „Skrzaty” zdobywają galaktykę. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978)
+**IV 1989** — „Skrzaty” zdobywają galaktykę. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978)
 
-**1996** — Pierwsze Święto Młodości. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
+**1996** — Pierwsze Święto Młodości. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
 
-**IX 2001** — Byłe pracownice zajmują biuro. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
+**IX 2001** — Byłe pracownice zajmują biuro. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
 
-**IX 2002** — Pierwsza pielgrzymka z Człuchowa do Zamartego. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
+**IX 2002** — Pierwsza pielgrzymka z Człuchowa do Zamartego. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
-**VI 2006** — Sołtys wykopuje pocisk. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589)
+**VI 2006** — Sołtys wykopuje pocisk. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589)
 
-**VII 2006** — Znicz gra z piłkarkami Victorii Sianów. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
+**VII 2006** — Znicz gra z piłkarkami Victorii Sianów. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
 
-**2021** — Spis: 727 mieszkańców. [77](https://www.polskawliczbach.pl/wies_Gledowo)
+**2021** — Spis: 727 mieszkańców. [78](https://www.polskawliczbach.pl/wies_Gledowo)
 
 ## Liczby, nazwy, osoby
 
@@ -353,15 +365,16 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1822 | 166 | Wieś. [12](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=101) |
 | 1867 | 414 | Spis powszechny. [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 426 | 54 domy. 123 ewangelików i 303 katolików. [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1885 | 573 | Razem z dworcem w Człuchowie, gdzie mieszkało 14 osób. [42](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
-| 1895 | 618 | Razem z dworcem, 33 osoby. [43](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
-| 1905 | 543 | Już bez dworca. Z folwarkiem Augusthof, 35 osób. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
-| 1910 | 578 | 290 mężczyzn i 288 kobiet. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
-| 1925 | 787 | 269 ewangelików, 506 katolików, 4 Żydów. [48](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) |
-| 1933 | 721 | Spis powszechny. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 708 | Spis powszechny. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2002 | 637 | Spis powszechny. [77](https://www.polskawliczbach.pl/wies_Gledowo) |
-| 2021 | 727 | Spis powszechny. [77](https://www.polskawliczbach.pl/wies_Gledowo) |
+| 1885 | 573 | Razem z dworcem w Człuchowie, gdzie mieszkało 14 osób. [43](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 618 | Razem z dworcem, 33 osoby. [44](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 543 | Już bez dworca. Z folwarkiem Augusthof, 35 osób. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 578 | 290 mężczyzn i 288 kobiet. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 787 | 269 ewangelików, 506 katolików, 4 Żydów. [49](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) |
+| 1933 | 721 | Spis powszechny. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 708 | Spis powszechny. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 637 | Spis powszechny. [78](https://www.polskawliczbach.pl/wies_Gledowo) |
+| 2021 | 727 | Spis powszechny. [78](https://www.polskawliczbach.pl/wies_Gledowo) |
+| 2025 | 744 | Zameldowani na stałe, dane gminy. [81](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -405,11 +418,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-Miejscowości o nazwie Lichtenhagen było wiele. Szukaj zestawu *Lichtenhagen, Kreis Schlochau*. W starych dokumentach jest też *Lichtenhayn*. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Od 1947 roku wieś nazywa się Ględowo. [55](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+Miejscowości o nazwie Lichtenhagen było wiele. Szukaj zestawu *Lichtenhagen, Kreis Schlochau*. W starych dokumentach jest też *Lichtenhayn*. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Od 1947 roku wieś nazywa się Ględowo. [56](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
 
-W 1910 roku i katolicy, i ewangelicy należeli do parafii w Człuchowie. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Nazwisko Semrau było w okolicy częste, więc sprawdzaj imiona i daty.
+W 1910 roku i katolicy, i ewangelicy należeli do parafii w Człuchowie. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Nazwisko Semrau było w okolicy częste, więc sprawdzaj imiona i daty.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [78](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -421,15 +434,15 @@ Dotknij punktu na mapie, aby poznać jego związek z Ględowem. Możesz przeł�
 
 ### Ględowo (Lichtenhagen)
 
-Wieś przy skrzyżowaniu szosy z drogą do Rychnów. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Wieś przy skrzyżowaniu szosy z drogą do Rychnów. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Człuchów (Schlochau)
 
-Stąd komtur, starosta i parafia. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Stąd komtur, starosta i parafia. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 ### Dworzec (Bahnhof Schlochau)
 
-Człuchowski dworzec, który przez lata należał do gminy Lichtenhagen. [33](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
+Człuchowski dworzec, który przez lata należał do gminy Lichtenhagen. [34](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
 
 ### Jezioro (Amts-See)
 
@@ -445,15 +458,15 @@ W 1889 roku razem z Lichtenhagen miała kupować nasiona i nawozy. [26](http
 
 ### Augustowo (Augusthof)
 
-Folwark. W 1905 roku mieszkało tu 35 osób. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Folwark. W 1905 roku mieszkało tu 35 osób. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 ### Jęczniki (Jenznick)
 
-Kościół okradziony tej samej nocy, co tutejszy. [46](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
+Kościół okradziony tej samej nocy, co tutejszy. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
 ### Kołdowo (Kaldau)
 
-Wieś na zachód od Człuchowa. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Wieś na zachód od Człuchowa. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 **Kroniki okolicy** [Człuchów](https://adamzorib.github.io/czluchow/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Płonica](https://adamzorib.github.io/plonica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -463,11 +476,11 @@ Mapa z 1935 roku. Zaczynamy na dworcu w Człuchowie, idziemy szosą do wsi, a
 
 ### Dworzec (Bahnhof Schlochau)
 
-Stał na ziemi gminy Lichtenhagen, ponad dwa kilometry od wsi. [33](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
+Stał na ziemi gminy Lichtenhagen, ponad dwa kilometry od wsi. [34](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
 
 ### Tartaki (Sägewerke)
 
-Na mapie skrót „S.W.”. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Pierwszy tartak parowy budowano tu w 1889 roku. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85224)
+Na mapie skrót „S.W.”. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Pierwszy tartak parowy budowano tu w 1889 roku. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85224)
 
 ### Szosa (Chaussee)
 
@@ -475,19 +488,19 @@ Na mapie skrót „S.W.”. [52](http://maps.mapywig.org/m/German_maps/series/02
 
 ### Kościół (Kirche)
 
-Wieża z polnych kamieni. [74](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo) Do środka schodzi się trzy stopnie w dół. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
+Wieża z polnych kamieni. [75](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo) Do środka schodzi się trzy stopnie w dół. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
 
 ### Szosa do Jęcznik (Straße nach Gr. Jenznick)
 
-Do 1945 roku prowadziła dalej na stację Firchau, dziś Wierzchowo. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Do 1945 roku prowadziła dalej na stację Firchau, dziś Wierzchowo. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Staw (Dorfteich)
 
-Jeden z kilku stawów we wsi. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Do którego parobcy wpychali wozy, nie wiemy. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
+Jeden z kilku stawów we wsi. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Do którego parobcy wpychali wozy, nie wiemy. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
 
 ### Kolej (Eisenbahn)
 
-Linia do Chojnic. W 1888 roku zawalił się tu gdzieś most. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282692/page/n2/mode/1up)
+Linia do Chojnic. W 1888 roku zawalił się tu gdzieś most. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282692/page/n2/mode/1up)
 
 ### Brzeg jeziora (Amts-See)
 
@@ -497,11 +510,11 @@ Gdzieś przy tym brzegu, w brzezinie, leżało jeziorko Clausa. [1](https://pol
 
 Ględowo, bis 1945 Lichtenhagen, liegt östlich von Schlochau hinter dem See. Am 24. Juni 1376 gab der Komtur Heinrich von Grobitz dem Schulzen Claus 60 Hufen und ein kleines Fischwasser im Birkicht. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1664 waren von 17 Bauern ein ganzer und ein halber übrig, doch in diesem Jahr war ein Schmied zugezogen. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-1848 saß der Freischulze Semrau in der preußischen Nationalversammlung. [15](https://www.digitale-sammlungen.de/de/view/bsb10015002?page=19) 1863 stellte der Ökonomiekommissar Martins öffentlich fünf Fragen zu dem Offizier, der seinen Sohn im Duell getötet hatte. [19](https://www.digitale-sammlungen.de/de/view/bsb10487708?page=934) Der Bahnhof Schlochau gehörte lange zur Gemeinde Lichtenhagen, obwohl er über zwei Kilometer vom Dorf entfernt lag. [33](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
+1848 saß der Freischulze Semrau in der preußischen Nationalversammlung. [15](https://www.digitale-sammlungen.de/de/view/bsb10015002?page=19) 1863 stellte der Ökonomiekommissar Martins öffentlich fünf Fragen zu dem Offizier, der seinen Sohn im Duell getötet hatte. [19](https://www.digitale-sammlungen.de/de/view/bsb10487708?page=934) Der Bahnhof Schlochau gehörte lange zur Gemeinde Lichtenhagen, obwohl er über zwei Kilometer vom Dorf entfernt lag. [34](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
 
-Einwohner: 166 im Jahr 1822, 426 im Jahr 1871, 578 im Jahr 1910, 787 im Jahr 1925, 708 im Jahr 1939. [12](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=101) [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [48](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Einwohner: 166 im Jahr 1822, 426 im Jahr 1871, 578 im Jahr 1910, 787 im Jahr 1925, 708 im Jahr 1939. [12](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=101) [20](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [49](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
-Zur Familienforschung: beide Konfessionen gehörten 1910 zu den Pfarreien in Schlochau. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Der untere Teil des Kirchturms besteht aus Feldsteinen. [74](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
+Zur Familienforschung: beide Konfessionen gehörten 1910 zu den Pfarreien in Schlochau. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Der untere Teil des Kirchturms besteht aus Feldsteinen. [75](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
 
 ## Źródła i opracowania
 
@@ -594,152 +607,161 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 29. [Konitzer Tageblatt (Neue Konitzer Zeitung), XI 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85224) · DE  
    Lebiehn i wspólnik z Rügenwalde budują parowy tartak na wybudowaniu Lichtenhagen przy dworcu Schlochau. — Tekst rozpoznany maszynowo · XII 2026
 
-30. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=299) · DE  
+30. [Program gimnazjum w Konitz, 1890 (rozprawa „Die Aussprache des Englischen…”)](https://www.digitale-sammlungen.de/de/view/bsb11489993?page=40) · DE  
+   Maturzyści, Michaelis 1889: Theodor Otto, ur. 17 VI 1868 w Lichtenhagen, syn właściciela dóbr, wybiera teologię. — Odczyt ze skanu · XII 2026
+
+31. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=299) · DE  
    Właściciel dóbr H. Semrau z Lichtenhagen mianowany naczelnikiem okręgu urzędowego Lichtenhagen; zastępca Biederstädt z Dt. Briesen. — Odczyt ze skanu · XII 2026
 
-31. [Thorner Zeitung, połowa VIII 1888](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282692/page/n2/mode/1up) · DE  
+32. [Thorner Zeitung, połowa VIII 1888](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282692/page/n2/mode/1up) · DE  
    „Eisenbahnbetriebsstörung”: po ulewach zawalił się most kolejowy pod Lichtenhagen, podróżni szli ponad dwa kilometry pieszo. — Odczyt ze skanu · XII 2026
 
-32. [Der Gesellige, 21 X 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up) · DE  
+33. [Der Gesellige, 21 X 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up) · DE  
    Korespondencja „Schlochau, 18. Oktober”: wybryki parobków w Lichtenhagen, wozy w stawie, piosenki na chórze. — Odczyt ze skanu · XII 2026
 
-33. [Stenographische Berichte des Preußischen Hauses der Abgeordneten, 1895, Anlagen](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45) · DE  
+34. [Stenographische Berichte des Preußischen Hauses der Abgeordneten, 1895, Anlagen](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45) · DE  
    Pismo landrata z 14 VI 1894: dworzec Schlochau należy gminnie do Lichtenhagen, ponad dwa kilometry od wsi. — Odczyt ze skanu · XII 2026
 
-34. [Germania, 12 V 1894](https://www.digitale-sammlungen.de/de/view/bsb11459153?page=429) · DE  
+35. [Germania, 12 V 1894](https://www.digitale-sammlungen.de/de/view/bsb11459153?page=429) · DE  
    Zarzut, że w Damnitz i Lichtenhagen nie rozdano kart wyborczych Centrum. — Odczyt ze skanu · XII 2026
 
-35. [Thorner Presse, VIII 1895 (nr 184)](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_184_158581/page/n1/mode/1up) · DE  
+36. [Thorner Presse, VIII 1895 (nr 184)](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_184_158581/page/n1/mode/1up) · DE  
    Korespondencja „Konitz, 5. August”: nocny pożar u gospodarzy Rödla i Franza Semraua w Lichtenhagen. — Odczyt ze skanu · XII 2026
 
-36. [Der Gesellige, 4 V 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_103_264469/page/n1/mode/1up) · DE  
+37. [Der Gesellige, 4 V 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_103_264469/page/n1/mode/1up) · DE  
    Notatka o wymownicy Semrau zabitej przez piorun na drodze w Lichtenhagen; dziecko na jej ręku przeżyło. — Odczyt ze skanu · XII 2026
 
-37. [Die Presse (Thorn), VII 1911 (nr 174)](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) · DE  
+38. [Die Presse (Thorn), VII 1911 (nr 174)](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) · DE  
    Proces oszusta Grundtkego: smalec i słonina zamówione latem 1910 r. w Lichtenhagen, sprzedane w Briesen (Wąbrzeźno); świadek, kierownik Spohn. — Tekst rozpoznany maszynowo · XII 2026
 
-38. [Danziger Courier, 20 II 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up) · DE  
+39. [Danziger Courier, 20 II 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up) · DE  
    Korespondencja „Schlochau, 17. Febr.”: dziewiętnastoletni listonosz Rost zginął w zamieci na obchodzie Schlochau–Lichtenhagen–Damnitz–Buschwinkel. — Odczyt ze skanu · XII 2026
 
-39. [Thorner Presse, 21 II 1900 (nr 43)](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_043_163308/page/n2/mode/1up) · DE  
+40. [Thorner Presse, 21 II 1900 (nr 43)](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_043_163308/page/n2/mode/1up) · DE  
    „Schlochau, 18. Februar. (Auf dem ersten Gange erfroren)”: Rosta znaleziono martwego na łące w Buschwinkel; w kronice miejskiej o trzech ofiarach śnieżycy. — Odczyt ze skanu · XII 2026
 
-40. [Thorner Zeitung, 10 II 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up) · DE  
+41. [Thorner Zeitung, 10 II 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up) · DE  
    Sąd w Konitz: szesnastoletni wychowanek opieki podpalił w nocy na 21 X 1904 stodołę swojego chlebodawcy w Lichtenhagen; trzy lata i cztery miesiące. — Odczyt ze skanu · XII 2026
 
-41. [Die Presse (Thorn), VIII 1911 (nr 195)](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293) · DE  
+42. [Die Presse (Thorn), VIII 1911 (nr 195)](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293) · DE  
    Korespondencja „Schlochau, 17. August”: upadłość spółki Ostdeutsche Fleisch-Industrie w Lichtenhagen przy dworcu Schlochau. — Tekst rozpoznany maszynowo · XII 2026
 
-42. [Gemeindelexikon für das Königreich Preußen, Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+43. [Gemeindelexikon für das Königreich Preußen, Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
    S. 160–161, nr 48: 1427 ha, 70 domów, 573 osoby; Bahnhof Schlochau 4 domy i 14 osób. — Odczyt ze skanu · XII 2026
 
-43. [Gemeindelexikon für das Königreich Preußen, Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+44. [Gemeindelexikon für das Königreich Preußen, Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
    S. 158–159, nr 48: 618 osób; Bahnhof Schlochau 3 domy i 33 osoby. — Odczyt ze skanu · XII 2026
 
-44. [Gemeindelexikon für das Königreich Preußen, Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+45. [Gemeindelexikon für das Königreich Preußen, Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
    S. 112–113, nr 49: 1339,2 ha, 58 domów, 543 osoby; Augusthof 2 domy i 35 osób. — Odczyt ze skanu · XII 2026
 
-45. [Gemeindelexikon für die Regierungsbezirke Danzig und Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+46. [Gemeindelexikon für die Regierungsbezirke Danzig und Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
    S. 54–55 (n63–n64), nr 49: 578 osób, język i wyznanie. — Odczyt ze skanu · XII 2026
 
-46. [Scranton Wochenblatt, 18 XI 1915](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1) · DE  
+47. [Scranton Wochenblatt, 18 XI 1915](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1) · DE  
    Proces Paula Rettkego w Konitz o włamania do pięciu kościołów powiatu, w tym w Lichtenhagen: pięć lat ciężkiego więzienia. — Tekst rozpoznany maszynowo · XII 2026
 
-47. [Akty i dokumenty dotyczące sprawy granic Polski na konferencji pokojowej w Paryżu, 1925](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) · PL  
+48. [Akty i dokumenty dotyczące sprawy granic Polski na konferencji pokojowej w Paryżu, 1925](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) · PL  
    S. 49–50: pierwszy projekt granicy koło Człuchowa, wymienia Lichtenhagen i Richnau. — Tekst rozpoznany maszynowo · XII 2026
 
-48. [Die Gemeinde Lichtenhagen im ehemaligen Kreis Schlochau (Informationssystem Pommern, kopia z 17 XII 2016)](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) · DE  
+49. [Die Gemeinde Lichtenhagen im ehemaligen Kreis Schlochau (Informationssystem Pommern, kopia z 17 XII 2016)](http://web.archive.org/web/20161217230907/http://gemeinde.lichtenhagen.kreis-schlochau.de/) · DE  
    Spis z 1925 r.: 787 osób (374 m., 413 k.), 105 domów, 161 gospodarstw; 269 ewangelików, 506 katolików, 4 Żydów; 13,3 km². — Opracowanie wtórne · odczyt XII 2026
 
-49. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) · DE  
+50. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) · DE  
    S. 74, nr 241: szkoła wspólna dla obu wyznań, 2 klasy, 96 dzieci. — Odczyt ze skanu · XII 2026
 
-50. [Heimat- und Kreiskalender für den Kreis Schlochau 1927](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/141/) · DE  
+51. [Heimat- und Kreiskalender für den Kreis Schlochau 1927](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/141/) · DE  
    Spis gmin, nr 32: 785 mieszkańców, przewodniczący gminy Georg Semrau; dalej (obraz 155) posterunek żandarmerii Pommeranza i telefon właściciela dóbr Klemensa Redella. — Odczyt ze skanu · XII 2026
 
-51. [Heimat- und Kreiskalender für den Kreis Schlochau 1932](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/) · DE  
+52. [Heimat- und Kreiskalender für den Kreis Schlochau 1932](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/142/) · DE  
    Spis gmin, nr 37: 787 mieszkańców, Georg Semrau; obraz 144: okręg urzędowy Brzeźna, Lichtenhagen, Niesewanz i Richnau. — Odczyt ze skanu · XII 2026
 
-52. [Topographische Karte 1:25 000, ark. 2370 Schlochau (Meßtischblatt), stan z 1935 r.](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
+53. [Topographische Karte 1:25 000, ark. 2370 Schlochau (Meßtischblatt), stan z 1935 r.](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
    Lichtenhagen, wybudowania „zu Lichtenhagen”, dworzec i mleczarnia („Molk.”), tartaki („S.W.” = Sägewerk) przy szosie; Augusthof. — Odczyt ze skanu · XII 2026
 
-53. [Heimatkalender für den Kreis Deutsch Krone 1937](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1937_300.207911863/page/n6/mode/1up) · DE  
+54. [Heimatkalender für den Kreis Deutsch Krone 1937](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1937_300.207911863/page/n6/mode/1up) · DE  
    S. 5: rysunek piórkiem „Dorfkirche in Lichtenhagen Kr. Schlochau”. — Odczyt ze skanu · XII 2026
 
-54. [R. Drozd, tabela osadnictwa z 1947 r., „Słupskie Studia Historyczne” nr 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+55. [R. Drozd, tabela osadnictwa z 1947 r., „Słupskie Studia Historyczne” nr 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 237 (obraz 241), tabela 1: 14 IX 1947 w Ględowie 35 rodzin polskich i 12 ukraińskich. — Opracowanie wtórne · odczyt XII 2026
 
-55. [Szczeciński Dziennik Wojewódzki, 1947, nr 7](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
+56. [Szczeciński Dziennik Wojewódzki, 1947, nr 7](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
    Obraz 13, wykaz nazw: „Ględowo, -wa, ględowski” za Lichtenhagen. — Odczyt ze skanu · XII 2026
 
-56. [Dziennik Urzędowy WRN w Koszalinie, 9 IV 1957, nr 3](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6) · PL  
+57. [Dziennik Urzędowy WRN w Koszalinie, 9 IV 1957, nr 3](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6) · PL  
    S. 2–3 (obrazy 2–3), poz. 11: na liście rozwiązanych spółdzielni nr 14, RZS „Zorza”, Ględowo. — Odczyt ze skanu · XII 2026
 
-57. [Głos Słupski, XI 1965, nr 277 (4102)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043) · PL  
+58. [Głos Słupski, XI 1965, nr 277 (4102)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043) · PL  
    List rolnika Kazimierza Adwenta z Ględowa: silosy stoją puste. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Głos Słupski, IV 1970, nr 118 (5511)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70451) · PL  
+59. [Głos Słupski, IV 1970, nr 118 (5511)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70451) · PL  
    Odpowiedź czytelniczce: bilet PKS z Ględowa do Człuchowa kosztuje 2 zł, także ulgowy. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Głos Słupski, III 1972, nr 83 (6204)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71545) · PL  
+60. [Głos Słupski, III 1972, nr 83 (6204)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71545) · PL  
    W 1970 r. powstała spółdzielnia produkcyjna w Ględowie. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Głos Słupski, IV 1973, nr 117 (8804)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) · PL  
+61. [Głos Słupski, IV 1973, nr 117 (8804)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) · PL  
    Młodzież uporządkowała skwer i ogrodzenie przy obelisku walk o wyzwolenie wsi. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Głos Pomorza, IV 1985, nr 97 (10223)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373) · PL  
+62. [Głos Pomorza, IV 1985, nr 97 (10223)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373) · PL  
    Stolarnia spółdzielni inwalidów w wynajętej dawnej kuźni w Ględowie. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Głos Pomorza, XI 1986, nr 257 (10686)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3452) · PL  
+63. [Głos Pomorza, XI 1986, nr 257 (10686)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3452) · PL  
    Medale „Za zasługi dla obronności kraju” dla Dziubów i Adwentów z Ględowa. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Głos Pomorza, IV 1989, nr 99 (11439)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978) · PL  
+64. [Głos Pomorza, IV 1989, nr 99 (11439)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3978) · PL  
    Drużyna zuchowa „Skrzaty” ze szkoły w Ględowie wygrywa przegląd programem „Zdobywamy galaktykę”. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [Dziennik Bałtycki, dodatek człuchowski, 27 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) · PL  
+65. [Dziennik Bałtycki, dodatek człuchowski, 27 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) · PL  
    Święto Młodości w Ględowie, organizowane od 1996 r. (por. nr z 20 VII). — Tekst rozpoznany maszynowo · XII 2026
 
-65. [Dziennik Bałtycki, dodatek człuchowski, 7 IX 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608) · PL  
+66. [Dziennik Bałtycki, dodatek człuchowski, 7 IX 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608) · PL  
    Byłe pracownice firmy Agrofruit okupują biuro Spółdzielni Rolniczej w Ględowie. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [Dziennik Bałtycki, dodatek człuchowski, 13 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) · PL  
+67. [Dziennik Bałtycki, dodatek człuchowski, 13 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) · PL  
    Pierwsza pielgrzymka z Człuchowa do Zamartego przechodzi przez Ględowo. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [Dziennik Człuchowski, 29 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81946) · PL  
+68. [Dziennik Człuchowski, 29 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81946) · PL  
    Dziesiąte Święto Młodości: turniej, mecz oldbojów, loteria, deszcz. — Tekst rozpoznany maszynowo · XII 2026
 
-68. [Dziennik Bałtycki, dodatek człuchowski, 30 VI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589) · PL  
+69. [Dziennik Bałtycki, dodatek człuchowski, 30 VI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589) · PL  
    Sołtys Jan Mielnik wykopał w swoim gospodarstwie pocisk artyleryjski 120 mm. — Tekst rozpoznany maszynowo · XII 2026
 
-69. [Dziennik Bałtycki, dodatek człuchowski, 28 VII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626) · PL  
+70. [Dziennik Bałtycki, dodatek człuchowski, 28 VII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626) · PL  
    S. 9: Święto Młodości, mecz oldbojów Znicza z drużyną kobiet Victorii Sianów, 6:6, w karnych 4:5. — Tekst rozpoznany maszynowo · XII 2026
 
-70. [Dziennik Człuchowski, 28 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500) · PL  
+71. [Dziennik Człuchowski, 28 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500) · PL  
    Znicz Ględowo przegrywa w karnych 4:5 z pierwszoligową kobiecą drużyną Victorii Sianów. — Tekst rozpoznany maszynowo · XII 2026
 
-71. [Dziennik Bałtycki, dodatek człuchowski, 11 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630) · PL  
+72. [Dziennik Bałtycki, dodatek człuchowski, 11 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630) · PL  
    Rodzice przedszkolaków z Ględowa grają „Czerwonego Kapturka”. — Tekst rozpoznany maszynowo · XII 2026
 
-72. [Dziennik Bałtycki, dodatek człuchowski, 5 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) · PL  
+73. [Dziennik Bałtycki, dodatek człuchowski, 5 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) · PL  
    Cykl „Nasze parafie”: kościół w Ględowie, trzy stopnie w dół, wieża wymaga remontu. — Tekst rozpoznany maszynowo · XII 2026
 
-73. [M. Kisielowski, Rys historyczny wsi Ględowo, dawna strona gminy Człuchów](http://archiwum.ugczluchow.pl/rys-historyczny-gledowo.html) · PL  
+74. [M. Kisielowski, Rys historyczny wsi Ględowo, dawna strona gminy Człuchów](http://archiwum.ugczluchow.pl/rys-historyczny-gledowo.html) · PL  
    Lustracja 1565, dzieje kościoła, szkoła, kuźnia i spółdzielnia po wojnie. — Opracowanie wtórne · odczyt XII 2026
 
-74. [Zdjęcia kościoła w Ględowie, Januszk57, 22 IV 2025, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo) · PL  
+75. [Zdjęcia kościoła w Ględowie, Januszk57, 22 IV 2025, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo) · PL  
    Cztery fotografie kościoła: wieża i nawa. — Sprawdzono ze źródłem · XII 2026
 
-75. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
+76. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
    S. 125, nr 31: jednoklasowa szkoła katolicka, 98 uczniów, nauczyciel August Conrad, ur. 8 III 1824, seminarium w Grudziądzu 1843. — Odczyt ze skanu · XII 2026
 
-76. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+77. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Lichtenhagen: 1925: 787, 1933: 721, 1939: 708. — Sprawdzono ze źródłem · XII 2026
 
-77. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Gledowo) · PL  
+78. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Gledowo) · PL  
    Mieszkańcy w spisach powszechnych: 637 w 2002 roku i 727 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-78. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+79. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+80. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+81. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
