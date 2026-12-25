@@ -214,6 +214,8 @@ Dolna część wieży bez tynku. Fot. Januszk57, CC BY-SA 4.0, Wikimedia Commons
 
 Relacji o tym, co działo się tu w 1945 roku, nie znaleźliśmy. Wiemy, że w 1973 roku stał we wsi obelisk o walkach. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) W 2006 roku sołtys Jan Mielnik wykopał w swoim gospodarstwie pocisk artyleryjski, 120 milimetrów. Przeleżał w ziemi ponad sześćdziesiąt lat. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589)
 
+Na powojennej liście zaginionych jest robotnik rolny Otto Gehrke z Lichtenhagen, 37 lat, najpewniej stąd. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w marcu 1945 roku w Berlinie. [82](https://archive.org/details/vc-vermiss/page/n4)
+
 ## Od 1945 · Puste silosy, pełny stadion
 
 ### Nowa nazwa, nowi ludzie
@@ -762,6 +764,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+82. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Otto Gehrke, ur. we IX 1907, Lichtenhagen; Berlin, III 1945. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
