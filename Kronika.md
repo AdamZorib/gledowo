@@ -68,6 +68,12 @@ W 1789 roku stały tu 23 zamieszkane domy. [10](https://www.digitale-sammlunge
 
 Lichtenhagen na mapie Schröttera. Po lewej Człuchów z zamkiem. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Lichtenhagen”, najpewniej szkoła wiejska w Ględowie. [99](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) To najstarszy ślad szkoły we wsi, jaki mamy. Rok wcześniej naliczono tu 166 mieszkańców. [12](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=101)
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [99](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Zgubiony paszport
 
 W 1830 roku czeladnik szewski Michael Riemer z Lichtenhagen podróżował z Torgau do Berlina. 2 września, między Treuenbrietzen a Beelitz, zgubił paszport. Magistrat w Treuenbrietzen dał mu nowy, a stary unieważnił w dzienniku urzędowym. [13](https://www.digitale-sammlungen.de/de/view/bsb10001505?page=544)
@@ -313,6 +319,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1664** — Jeden gospodarz i pół, nowy kowal. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 **1789** — 23 zamieszkane domy. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=265)
+
+**1823** — Szkoła w Ględowie zamawia kronikę wydaną w Królewcu. [99](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **2 IX 1830** — Szewc Riemer gubi paszport. [13](https://www.digitale-sammlungen.de/de/view/bsb10001505?page=544)
 
@@ -845,6 +853,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [Mittelalterliche und spätere Siedlungsräume, dargestellt am Schlochauer Land, Zeitschrift für Ostforschung 5, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) · DE  
    S. 365: Lichtenhagen założył pewnie komtur Dietrich von Lichtenhain (1323–1326). — Opracowanie wtórne · odczyt XII 2026
+
+99. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX: „Die Dorfschule zu Lichtenhagen”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
