@@ -198,6 +198,10 @@ W nocy na 21 października 1904 roku szesnastoletni chłopak, oddany tu na sł
 
 Paul Rettke w ciągu jednej nocy okradł pięć kościołów: w Człuchowie, [Jęcznikach](https://adamzorib.github.io/jeczniki/), [Rychnowach](https://adamzorib.github.io/rychnowy/), Lichtenhagen i [Wierzchowie](https://adamzorib.github.io/wierzchowo/). W koszu w jego berlińskim mieszkaniu znaleziono dużo skradzionych rzeczy, także złotych i srebrnych. Twierdził, że dał mu je na przechowanie ślusarz Müller. Takiego ślusarza nie znaleziono. Sąd w Chojnicach dał mu pięć lat. Znamy tę sprawę z niemieckiej gazety wydawanej w Pensylwanii w 1915 roku. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
+### Augusthof idzie na sprzedaż
+
+Pod koniec marca 1907 roku gazeta podała, że majątek Augusthof, dziś Augustowo koło Ględowa, kupił Friedrich Bigalke z Chojnic. Zapłacił 193 000 marek za prawie 189 hektarów. Wcześniej majątek należał do von Thina, naczelnika okręgu. [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1)
+
 ### Bez egzaminu ustnego
 
 Alexius i Franz Paulusowie, synowie nauczyciela z Ględowa, urodzili się tu w 1888 i 1889 roku. Obaj zdali maturę w Chojnicach i obu zwolniono z egzaminu ustnego. Alexius wybrał w 1907 roku teologię, a Franz dwa lata później filologię. [84](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) [85](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333/page/n16)
@@ -357,6 +361,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **16 II 1900** — Listonosz Rost zamarza na pierwszym obchodzie. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
 
 **21 X 1904** — Podpalenie. Ginie 39 owiec. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up)
+
+**III 1907** — Friedrich Bigalke kupuje majątek Augusthof. [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1)
 
 **1 XII 1910** — Spis: 578 mieszkańców. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
@@ -856,6 +862,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX: „Die Dorfschule zu Lichtenhagen”. — Odczyt ze skanu · XII 2026
+
+100. [Thorner Zeitung, 31 III 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1) · DE  
+   Majątek Augusthof kupuje Friedrich Bigalke z Chojnic. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
