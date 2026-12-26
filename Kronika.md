@@ -132,6 +132,10 @@ August Conrad skończył seminarium nauczycielskie w Grudziądzu w 1843 roku.
 
 17 kwietnia 1894 roku zebrali się nauczyciele z okręgu, najpewniej w szkole w Ględowie. Miejsca gazeta nie podała. Hannemann z [Jęcznik Wielkich](https://adamzorib.github.io/jeczniki/) poprowadził dla nich pokazową lekcję. Uczył chłopców z Ględowa czterech sposobów szczepienia drzew owocowych. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4)
 
+### Pociąg numer 434
+
+11 stycznia 1885 roku przed południem z Chojnic wyjechał pociąg do Szczecinka. Trzy kilometry przed [Człuchowem](https://adamzorib.github.io/czluchow/), koło Ględowa, trafił na wielkie zwały śniegu i wypadł z szyn. Nikomu nic poważnego się nie stało. Z Człuchowa przyjechała druga lokomotywa i zawiozła podróżnych i pocztę dalej, do miasta. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2)
+
 ### Kto pilnował szkół
 
 Bauer z Ględowa był naczelnikiem okręgu. W imieniu urzędu pilnował też szkół w Ględowie i [Rychnowach](https://adamzorib.github.io/rychnowy/) oraz katolickiej szkoły w [Dębnicy](https://adamzorib.github.io/debnica/). Na początku grudnia 1885 roku dziennik urzędowy podał, że Bauer nie żyje, a jego szkoły przejmują inni. Dębnicę wziął inspektor Treichel z Człuchowa, a Ględowo i Rychnowy inspektor Gerner z [Debrzna](https://adamzorib.github.io/debrzno/). [109](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1548) Kiedy Bauer umarł, nie napisano.
@@ -172,7 +176,7 @@ W tym samym roku maturę w Chojnicach zdał Theodor Otto, syn właściciela ma
 
 W listopadzie 1889 roku dwaj przedsiębiorcy z Darłowa budowali przy dworcu tartak parowy. Gazeta napisała, że takie tartaki rosną tu „jak grzyby z ziemi”. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85224)
 
-Działała tam też spółdzielnia rzeźników. Latem 1910 roku oszust zamówił w niej 25 funtów smalcu i 25 funtów słoniny. Kierownik mówił w sądzie, że zaufał, bo firma miała długą nazwę, a list był stanowczy. Smalec sprzedano potem taniej, niż kosztował. Sprawa wyszła na procesie w lipcu 1911 roku. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) Wcześniej, 6 marca 1911 roku, ogłoszono upadłość innej firmy z Ględowa: Zachodniopruskiej Spółdzielni Zbytu Produktów. Chodziło najpewniej o produkty rolne. Jej majątkiem miał się zająć Spohn, dziedzic z [Raciniewa](https://adamzorib.github.io/raciniewo/). [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_060_166101/page/n5) Kierownik spółdzielni rzeźników też nazywał się Spohn. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) Czy to ten sam człowiek i czy te firmy były ze sobą związane, nie wiemy. W sierpniu tego samego roku upadła spółka mięsna przy dworcu, Ostdeutsche Fleisch-Industrie. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
+Działała tam też spółdzielnia rzeźników. Latem 1910 roku oszust zamówił w niej 25 funtów smalcu i 25 funtów słoniny. Kierownik mówił w sądzie, że zaufał, bo firma miała długą nazwę, a list był stanowczy. Smalec sprzedano potem taniej, niż kosztował. Sprawa wyszła na procesie w lipcu 1911 roku. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) Wcześniej, 6 marca 1911 roku, ogłoszono upadłość innej firmy z Ględowa: Zachodniopruskiej Spółdzielni Zbytu Produktów. Chodziło najpewniej o produkty rolne. Jej majątkiem miał się zająć Spohn, dziedzic z [Raciniewa](https://adamzorib.github.io/raciniewo/). [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_060_166101/page/n5) Kierownik spółdzielni rzeźników też nazywał się Spohn. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) Najpewniej to ten sam człowiek i ta sama rzeźnia. Piszemy o tym dalej. W sierpniu tego samego roku upadła spółka mięsna przy dworcu, Ostdeutsche Fleisch-Industrie. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
 
 ### Ziemniaki z kopca
 
@@ -230,6 +234,12 @@ Notatka z Człuchowa w toruńskiej gazecie. [40](https://archive.org/details/k
 
 27 października 1900 roku wieczorem starsza kobieta jechała koleją do krewnych w Ględowie. Na dworcu w Wierzchowie wyskoczyła z pociągu, który już ruszył. Straciła nogę. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_256_260935/page/n5) Opisujemy to w [kronice Wierzchowa](https://adamzorib.github.io/wierzchowo/#skok1900).
 
+### Dwa razy polityka
+
+W niedzielę 17 maja 1903 roku wieczorem w Ględowie przemawiał Otto Böckler, polityk antysemitów. Po południu był w [Słupi](https://adamzorib.github.io/slupia/#zebranie1903). [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) Za miesiąc były wybory do parlamentu. [123](https://de.wikipedia.org/wiki/Reichstagswahl_1903) Przyszli też ludzie z Człuchowa. Opisała to berlińska gazeta antysemitów, która chwaliła swoich. Napisała o „żywych oklaskach”, ale nie podała, co mówił. Spodziewano się sporu z liberałami, których w Ględowie prowadził Weinberg, właściciel tartaku. Nie przyszli. Rozdali tylko ulotkę, według gazety pełną wyzwisk. Sama gazeta nazwała ich „żydowskimi liberałami”. Tak wyzywała przeciwników. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) Böckler został posłem z naszego okręgu i był nim do 1907 roku. [125](https://de.wikipedia.org/wiki/Otto_B%C3%B6ckler) Dwa miesiące po zebraniu sąd ukarał go grzywną za zniesławienie żydowskich świadków. [124](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=237) Pisze o tym [kronika Człuchowa](https://adamzorib.github.io/czluchow/#syn1900).
+
+Jesienią tego samego roku w Chojnicach powstał związek wyborczy liberałów, dla powiatów chojnickiego i człuchowskiego. Na jego czele stanął Weinberg z Ględowa, najpewniej ten sam. Tu nazwano go właścicielem młyna parowego. Gazeta z Dortmundu napisała, że bardzo dużo robi dla liberałów. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E2EKNVFXUZ6WKAPQWTTJUGF2LSOOG2NY?issuepage=1) Więcej o nim jest w [kronice Kołdowa](https://adamzorib.github.io/koldowo/#weinberg1898).
+
 ### Trzydzieści dziewięć owiec
 
 W nocy na 21 października 1904 roku szesnastoletni chłopak, oddany tu na służbę przez opiekę z Gdańska, podpalił stodołę gospodarza. Podobno mścił się za to, jak go traktowano. Spłonęło 39 owiec, osiem gęsi, dwoje sań i całe zboże. Sąd dał mu trzy lata i cztery miesiące. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up)
@@ -248,6 +258,20 @@ Alexius i Franz Paulusowie, synowie nauczyciela z Ględowa, urodzili się tu w
 
 Johannes Dobrindt, syn gospodarza, zaczynał w Debrznie. W 1907 roku zdał maturę w Chojnicach i wybrał medycynę. [87](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n12) [88](https://archive.org/details/kpbc.umk.pl.594_konitz_konigliches_1908_001_213325/page/n18)
 
+### Świńskie głowy na zamówienie
+
+30 czerwca 1910 roku firma Ostdeutsche Fleischindustrie z Ględowa reklamowała się w Królewcu. Wysyłała smalec w puszkach po 20–25 funtów, wątrobiankę z cebulą, kaszankę, świeże świńskie głowy, peklowane uszy, ryje i nóżki. Kto brał co najmniej sto par kiełbasek w puszkach, płacił 60 fenigów za pięć par. Kto był dla firmy obcy, płacił przy odbiorze paczki. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M6WLY2ZFDVK2UBA5MATWXMTNWCTJQM6R?issuepage=4)
+
+![Cennik rzeźni](assets/u_kielbaski1910.webp)
+
+Ogłoszenie rzeźni z Ględowa w gazecie z Królewca, 30 czerwca 1910 roku. Lichtenhagen to Ględowo. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M6WLY2ZFDVK2UBA5MATWXMTNWCTJQM6R?issuepage=4)
+
+Zaczął to dziedzic, doktor von Ganse. Na ziemi Ględowa zbudował z pomocą spółdzielni wielką rzeźnię z chłodnią. Spółdzielnia upadła, a on stracił 120 tysięcy marek. Założył więc nową spółkę i miał w niej 80 tysięcy. Wspólnikami byli dziedzic Spohn i von Münchow z [Gockowa](https://adamzorib.github.io/gockowo/). Kierownik z Saksonii przysyłał świetne bilanse, a von Ganse musiał dopłacać kolejne tysiące. W końcu kierownika zwolniono. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7)
+
+Kierownik poszedł do sądu. Przyniósł pisemne zapewnienia dwóch rzeźników, którzy skupowali dla firmy bydło. Twierdzili, że przez szparę w drzwiach usłyszeli słowa von Gansego i Spohna. Obaj dziedzice zaprzeczyli pod przysięgą. Sąd w Chojnicach uznał, że zapewnienia były nieprawdziwe, i skazał rzeźników na pół roku więzienia. Bronił ich Wolfgang Heine, adwokat z Berlina i poseł socjaldemokratów. Gazeta opisała to 8 maja 1911 roku. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) Co dokładnie mieli usłyszeć, nie napisała.
+
+29 maja 1911 roku rzeźnia z pięcioma hektarami ziemi miała iść na licytację. W księdze gruntów jako właściciel stała Zachodniopruska Spółka Zbytu Produktów. To najpewniej ta firma, której upadłość ogłoszono w marcu. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HO5MOAGS3P6EF6HSG6EWB56HKNP77B6D?issuepage=14) [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_060_166101/page/n5) W sierpniu upadła też spółka Ostdeutsche Fleischindustrie. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293) Kto kupił rzeźnię, nie wiemy.
+
 ### Śmierć w hotelu
 
 We wtorek, 24 września 1912 roku, Leo Otto sprzedał swój majątek w Ględowie. Było tego ponad 450 mórg, czyli około 115 hektarów. Kupili go właściciele młyna parowego w [Człuchowie](https://adamzorib.github.io/czluchow/), bracia Neumann. Gazeta wydrukowała ich nazwisko jako „Naumann”. Zapłacili ponad 300 000 marek. Następnego dnia Ottona znaleziono martwego w pokoju hotelowym. Umarł najpewniej na serce. Nie miał żony. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) Czy był krewnym Theodora Otto, teologa ze wsi, nie wiemy.
@@ -262,6 +286,16 @@ Gustav Becker trafił na listy cztery razy, zawsze jako ranny: w maju 1916, w 
 
 ## 1918–1945 · Szkoła i rysunek
 
+### Szukamy młodego lekarza
+
+W kwietniu 1919 roku w Ględowie stał batalion „Westfalskiego Freikorpsu Pfeffer”. Był to oddział ochotników. Zbierał ludzi do „straży granicznej Wschód”, czyli na granicę, o którą Niemcy spierali się z Polską. Przez berlińską gazetę szukał młodego lekarza, najlepiej takiego, który był już na wojnie. Dawał 450 marek miesięcznie, pięć marek dodatku za dzień, jedzenie i kwaterę. Telegramy miały przychodzić do Ględowa. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GVDRRDHGJZRNYHLCTW47QVZ2DW76RCFS?issuepage=9) [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7IBHZ5BG2YGDVLY2URARNSHPWC4O3EP?issuepage=11)
+
+![„Junger Arzt”, czyli młody lekarz](assets/u_freikorps1919b.webp)
+
+Oddział ochotników Pfeffera, który stał w Ględowie, szuka lekarza. Berlińska gazeta z 15 kwietnia 1919 roku. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7IBHZ5BG2YGDVLY2URARNSHPWC4O3EP?issuepage=11)
+
+W maju oddział był już w Mitawie, dziś Jełgawa na Łotwie, i znowu szukał lekarzy. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MKJXFSM2DZCXGZOLCKGCSKDMW6JSTQI?issuepage=21) Dowodził nim Franz Pfeffer von Salomon. Później jego ludzie wzięli udział w puczu Kappa, próbie obalenia rządu. Walczyli też z powstaniem robotników w Zagłębiu Ruhry i na Górnym Śląsku. W latach 1926–1930 Pfeffer stał na czele SA, bojówek Hitlera. [134](https://de.wikipedia.org/wiki/Franz_Pfeffer_von_Salomon)
+
 ### Po której stronie
 
 W 1919 roku planowano granicę Polski i Niemiec. Już w pierwszym projekcie biegła na wschód od wsi. Jęczniki i [Nieżywięć](https://adamzorib.github.io/niezywiec/) miały być wtedy w Polsce, więc granica szłaby tuż za polami. [48](https://polona.pl/preview/4819acad-1279-431d-beb4-94076cc89212) Lichtenhagen zostało w Niemczech.
@@ -269,6 +303,14 @@ W 1919 roku planowano granicę Polski i Niemiec. Już w pierwszym projekcie 
 ### Baraki przy drodze
 
 Po pierwszej wojnie światowej przy drodze do Człuchowa stanęły baraki. Zamieszkali w nich ludzie, którzy przenieśli się z Polski do Niemiec. [94](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) Kalendarz na 1928 rok wymienia baraki jako osobną część wsi, obok majątku Augusthof. [52](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/166/) Pewnie także dlatego po wojnie przybyło we wsi mieszkańców.
+
+### Neumann z Augustowa
+
+W czasie pierwszej wojny majątek Augusthof, dziś Augustowo, sprzedawał zboże na siew. Latem 1916 roku reklamował w Berlinie żyto ozime. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/32VCJFOQNZO2DUSQGVL7UHCF23UFTJX6?issuepage=10) W 1923 roku mieszkał tam kupiec Julius Neumann, właściciel firmy Bracia Neumann z [Człuchowa](https://adamzorib.github.io/czluchow/). W kwietniu zamienił swój tartak i handel drewnem w spółkę akcyjną, a w lipcu ogłosił to sąd. Dostał za nie akcje za 36 milionów marek. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PLTX62JPOAWW4SSGERBH65YYO6OLDYC?issuepage=23) Ta suma mówi niewiele, bo pieniądz tracił wtedy wartość „w najszybszym tempie”. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJSMY2UZECGANGVD3CMOAQTATCLEUENC?issuepage=4)
+
+Spółkę założyło z Neumannem jeszcze kilka osób. Dwie z nich to Edith Landshut z domu Neumann i kupiec Josef Landshut, oboje z Człuchowa. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PLTX62JPOAWW4SSGERBH65YYO6OLDYC?issuepage=23) W lipcu 1941 roku na urzędowej liście ludzi, którym Niemcy odebrały obywatelstwo, są Edith Landshut z domu Neumann i Joseph Landshut. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANSTPROL6I5D3AVBHHMMHQCG7FBZOVSQ?issuepage=2) To najpewniej ci sami ludzie. W tamtych latach robiono tak głównie z Żydami, którzy wyjechali za granicę. [139](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) Więcej jest w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#obywatelstwo).
+
+Firmę Bracia Neumann sąd wykreślił jesienią 1937 roku. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IBUYCBBSVT6ELKPFPVBFLAHQCODDATR?issuepage=19) Co stało się z Juliusem Neumannem i kiedy Augusthof przestał być jego domem, nie wiemy.
 
 ### Jedna szkoła, dwa wyznania
 
@@ -291,6 +333,12 @@ W 1887 roku napisano, że wieża jest z cegły. [25](https://polona.pl/previe
 ![Kamień pod tynkiem](assets/wieza2025.webp)
 
 Dolna część wieży bez tynku. Fot. Januszk57, CC BY-SA 4.0, Wikimedia Commons, kadr przycięty. [76](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
+
+### Osiedle dla ludzi z SA
+
+Wiosną 1939 roku w Augusthof budowano nowe gospodarstwa. Po raz pierwszy w powiecie całe osiedle miało być dla członków SA, bojówek partii nazistowskiej. W maju pokazano je ludziom, którzy zajmowali się w SA osadnictwem. Przyjechali z całych Niemiec na kurs. Tego samego dnia zawieziono ich też na polską granicę. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UOYHH63EYSDN43SA5JPHKCU6DIQCKTNQ?issuepage=3)
+
+W sierpniu 1942 roku gazeta podała, że osiedle zwiedził Viktor Lutze, szef sztabu SA. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AQZLDBYZNCQVH47HBW3NRSEGAPWQ6M3Q?issuepage=2) [142](https://de.wikipedia.org/wiki/Viktor_Lutze) Gazeta napisała o „wzorowej pracy”. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AQZLDBYZNCQVH47HBW3NRSEGAPWQ6M3Q?issuepage=2) Obie wiadomości to propaganda. Pół roku przed kursem, w listopadzie 1938 roku, SA niszczyła synagogi i napadała na Żydów w całych Niemczech. [142](https://de.wikipedia.org/wiki/Viktor_Lutze) Ilu ludzi tu osiedlono, skąd przyjechali i do kogo wcześniej należała ziemia, nie podano.
 
 ### 1945
 
@@ -412,6 +460,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 II 1880** — Ammon opisuje groby spod żwiru. [22](https://www.digitale-sammlungen.de/de/view/bsb11575735?page=147)
 
+**11 I 1885** — Pociąg wykoleja się w śniegu. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2)
+
 **XII 1885** — Inspektorzy przejmują szkoły po zmarłym Bauerze. [109](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1548)
 
 **IX 1886** — Róża kwitnie trzeci raz w roku. [24](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_221_139730)
@@ -444,9 +494,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 II 1900** — Listonosz Rost zamarza na pierwszym obchodzie. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
 
+**17 V 1903** — Zebranie Böcklera, polityka antysemitów. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2)
+
 **21 X 1904** — Podpalenie. Ginie 39 owiec. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up)
 
 **III 1907** — Friedrich Bigalke kupuje majątek Augusthof. [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1)
+
+**30 VI 1910** — Rzeźnia z Ględowa ogłasza ceny w Królewcu. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M6WLY2ZFDVK2UBA5MATWXMTNWCTJQM6R?issuepage=4)
 
 **1 XII 1910** — Spis: 578 mieszkańców. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
@@ -458,9 +512,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1915** — Gazeta z Pensylwanii pisze o włamaniach. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
+**IV 1919** — Oddział ochotników szuka lekarza. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7IBHZ5BG2YGDVLY2URARNSHPWC4O3EP?issuepage=11)
+
+**VII 1923** — Sąd ogłasza spółkę akcyjną Juliusa Neumanna z Augusthof. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PLTX62JPOAWW4SSGERBH65YYO6OLDYC?issuepage=23)
+
 **1927** — W szkole uczy się 96 dzieci. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
 **1937** — Rysunek kościoła w kalendarzu. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1937_300.207911863/page/n6/mode/1up)
+
+**V 1939** — W Augusthof powstaje osiedle dla członków SA. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UOYHH63EYSDN43SA5JPHKCU6DIQCKTNQ?issuepage=3)
 
 **14 IX 1947** — 35 rodzin polskich i 12 ukraińskich. [56](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -1021,6 +1081,72 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) · PL  
    S. 7: spóźniony remont boisk w Ględowie i Polnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+121. [National-Zeitung (Berlin), 12 I 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2) · DE  
+   s. 2: wiadomość ze Szczecinka z 11 stycznia o pociągu wykolejonym koło Ględowa. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+122. [Staatsbürger-Zeitung (Berlin), 19 V 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOIOGJLN2FGWMWSZKIWLNSI36EYGINAW?issuepage=2) · DE  
+   s. 2: zebrania Böcklera, wieczorem w Ględowie. To gazeta antysemicka. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+123. [Wikipedia niemiecka, Reichstagswahl 1903](https://de.wikipedia.org/wiki/Reichstagswahl_1903) · DE  
+   Data wyborów: 16 czerwca 1903 roku — Sprawdzone · XII 2026
+
+124. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, nr 29 z 22 VII 1903](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=237) · DE  
+   S. 229: Otto Böckler skazany 18 VII 1903 na 300 marek za zniesławienie pięciorga żydowskich świadków — Odczyt ze skanu · XII 2026
+
+125. [Wikipedia niemiecka, Otto Böckler](https://de.wikipedia.org/wiki/Otto_B%C3%B6ckler) · DE  
+   Poseł do Reichstagu z okręgu Człuchów–Złotów w latach 1903–1907 — Sprawdzone · XII 2026
+
+126. [Dortmunder Zeitung, 28 X 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E2EKNVFXUZ6WKAPQWTTJUGF2LSOOG2NY?issuepage=1) · DE  
+   s. 1: liberalny związek wyborczy w Chojnicach pod kierunkiem Weinberga z Ględowa — Tekst rozpoznany maszynowo · XII 2026
+
+127. [Königsberger Hartungsche Zeitung, 30 VI 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M6WLY2ZFDVK2UBA5MATWXMTNWCTJQM6R?issuepage=4) · DE  
+   s. 4: ogłoszenie firmy Ostdeutsche Fleischindustrie z cenami. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+128. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 8 IV 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HO5MOAGS3P6EF6HSG6EWB56HKNP77B6D?issuepage=14) · DE  
+   s. 14: termin licytacji rzeźni w Ględowie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+129. [Deutsche Tageszeitung (Berlin), 8 V 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) · DE  
+   s. 7: proces w Chojnicach i dzieje rzeźni w Ględowie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+130. [Deutsche Tageszeitung (Berlin), 31 VII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/32VCJFOQNZO2DUSQGVL7UHCF23UFTJX6?issuepage=10) · DE  
+   s. 10: majątek Augusthof sprzedaje żyto na siew. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+131. [Tägliche Rundschau (Berlin), 10 IV 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GVDRRDHGJZRNYHLCTW47QVZ2DW76RCFS?issuepage=9) · DE  
+   s. 9: oddział w Ględowie szuka młodego lekarza. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+132. [Tägliche Rundschau (Berlin), 15 IV 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7IBHZ5BG2YGDVLY2URARNSHPWC4O3EP?issuepage=11) · DE  
+   s. 11: to samo ogłoszenie pięć dni później. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+133. [Tägliche Rundschau (Berlin), 11 V 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MKJXFSM2DZCXGZOLCKGCSKDMW6JSTQI?issuepage=21) · DE  
+   s. 21: ten sam oddział szuka lekarzy, już z Mitawy. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+134. [Wikipedia niemiecka, Franz Pfeffer von Salomon](https://de.wikipedia.org/wiki/Franz_Pfeffer_von_Salomon) · DE  
+   Freikorps Westfalen, Bałtyk, Zagłębie Ruhry, Górny Śląsk, pucz Kappa, dowództwo SA w latach 1926–1930 — Sprawdzone · XII 2026
+
+135. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 30 VII 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PLTX62JPOAWW4SSGERBH65YYO6OLDYC?issuepage=23) · DE  
+   s. 23: spółka akcyjna Juliusa Neumanna z Augusthof i lista założycieli. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+136. [Hallesche Zeitung, 2 VIII 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJSMY2UZECGANGVD3CMOAQTATCLEUENC?issuepage=4) · DE  
+   s. 4: kapitał spółki i udział Neumanna. Obok wiadomość o szybkim spadku wartości pieniądza — Tekst rozpoznany maszynowo · XII 2026
+
+137. [Deutscher Reichsanzeiger, 27 I 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IBUYCBBSVT6ELKPFPVBFLAHQCODDATR?issuepage=19) · DE  
+   firmy wykreślone z rejestru sądu w Człuchowie, wśród nich Bracia Neumann — Odczyt ze skanu · XII 2026
+
+138. [Deutscher Reichsanzeiger, 4 VII 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANSTPROL6I5D3AVBHHMMHQCG7FBZOVSQ?issuepage=2) · DE  
+   lista ludzi pozbawionych obywatelstwa, rodzina Landshut — Odczyt ze skanu · XII 2026
+
+139. [Wikipedia niemiecka, ustawa z 14 lipca 1933 roku o odbieraniu obywatelstwa](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) · DE  
+   Kogo dotyczyła i jak naziści używali jej przeciw Żydom na emigracji — Sprawdzone · XII 2026
+
+140. [Der Ammerländer, 15 V 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UOYHH63EYSDN43SA5JPHKCU6DIQCKTNQ?issuepage=3) · DE  
+   s. 3: kurs SA w Człuchowie i osiedle w budowie w Augusthof — Tekst rozpoznany maszynowo · XII 2026
+
+141. [Gießener Anzeiger, 17 VIII 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AQZLDBYZNCQVH47HBW3NRSEGAPWQ6M3Q?issuepage=2) · DE  
+   s. 2: szef sztabu SA w osiedlu Augusthof. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+142. [Wikipedia niemiecka, Viktor Lutze](https://de.wikipedia.org/wiki/Viktor_Lutze) · DE  
+   Szef sztabu SA od 1934 roku — Sprawdzone · XII 2026
 
 ## O opracowaniu
 
