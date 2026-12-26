@@ -248,10 +248,6 @@ W nocy na 21 października 1904 roku szesnastoletni chłopak, oddany tu na sł
 
 Pod koniec marca 1907 roku gazeta podała, że majątek Augusthof, dziś Augustowo koło Ględowa, kupił Friedrich Bigalke z Chojnic. Zapłacił 193 000 marek za prawie 189 hektarów. Wcześniej majątek należał do von Thina, naczelnika okręgu. [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1)
 
-### Pięć kościołów w jedną noc
-
-Paul Rettke w ciągu jednej nocy okradł pięć kościołów: w Człuchowie, [Jęcznikach](https://adamzorib.github.io/jeczniki/), [Rychnowach](https://adamzorib.github.io/rychnowy/), Lichtenhagen i [Wierzchowie](https://adamzorib.github.io/wierzchowo/). W koszu w jego berlińskim mieszkaniu znaleziono dużo skradzionych rzeczy, także złotych i srebrnych. Twierdził, że dał mu je na przechowanie ślusarz Müller. Takiego ślusarza nie znaleziono. Sąd w Chojnicach dał mu pięć lat. Znamy tę sprawę z niemieckiej gazety wydawanej w Pensylwanii w 1915 roku. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
-
 ### Bez egzaminu ustnego
 
 Alexius i Franz Paulusowie, synowie nauczyciela z Ględowa, urodzili się tu w 1888 i 1889 roku. Obaj zdali maturę w Chojnicach i obu zwolniono z egzaminu ustnego. Alexius wybrał w 1907 roku teologię, a Franz dwa lata później filologię. [84](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) [85](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333/page/n16)
@@ -275,6 +271,10 @@ Kierownik poszedł do sądu. Przyniósł pisemne zapewnienia dwóch rzeźników,
 ### Śmierć w hotelu
 
 We wtorek, 24 września 1912 roku, Leo Otto sprzedał swój majątek w Ględowie. Było tego ponad 450 mórg, czyli około 115 hektarów. Kupili go właściciele młyna parowego w [Człuchowie](https://adamzorib.github.io/czluchow/), bracia Neumann. Gazeta wydrukowała ich nazwisko jako „Naumann”. Zapłacili ponad 300 000 marek. Następnego dnia Ottona znaleziono martwego w pokoju hotelowym. Umarł najpewniej na serce. Nie miał żony. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) Czy był krewnym Theodora Otto, teologa ze wsi, nie wiemy.
+
+### Pięć kościołów w jedną noc
+
+Paul Rettke w ciągu jednej nocy okradł pięć kościołów: w Człuchowie, [Jęcznikach](https://adamzorib.github.io/jeczniki/), [Rychnowach](https://adamzorib.github.io/rychnowy/), Lichtenhagen i [Wierzchowie](https://adamzorib.github.io/wierzchowo/). W koszu w jego berlińskim mieszkaniu znaleziono dużo skradzionych rzeczy, także złotych i srebrnych. Twierdził, że dał mu je na przechowanie ślusarz Müller. Takiego ślusarza nie znaleziono. Sąd w Chojnicach dał mu pięć lat. Znamy tę sprawę z niemieckiej gazety wydawanej w Pensylwanii w 1915 roku. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
 ### Listy strat
 
