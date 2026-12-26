@@ -244,13 +244,13 @@ Jesienią tego samego roku w Chojnicach powstał związek wyborczy liberałów,
 
 W nocy na 21 października 1904 roku szesnastoletni chłopak, oddany tu na służbę przez opiekę z Gdańska, podpalił stodołę gospodarza. Podobno mścił się za to, jak go traktowano. Spłonęło 39 owiec, osiem gęsi, dwoje sań i całe zboże. Sąd dał mu trzy lata i cztery miesiące. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up)
 
-### Pięć kościołów w jedną noc
-
-Paul Rettke w ciągu jednej nocy okradł pięć kościołów: w Człuchowie, [Jęcznikach](https://adamzorib.github.io/jeczniki/), [Rychnowach](https://adamzorib.github.io/rychnowy/), Lichtenhagen i [Wierzchowie](https://adamzorib.github.io/wierzchowo/). W koszu w jego berlińskim mieszkaniu znaleziono dużo skradzionych rzeczy, także złotych i srebrnych. Twierdził, że dał mu je na przechowanie ślusarz Müller. Takiego ślusarza nie znaleziono. Sąd w Chojnicach dał mu pięć lat. Znamy tę sprawę z niemieckiej gazety wydawanej w Pensylwanii w 1915 roku. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
-
 ### Augusthof idzie na sprzedaż
 
 Pod koniec marca 1907 roku gazeta podała, że majątek Augusthof, dziś Augustowo koło Ględowa, kupił Friedrich Bigalke z Chojnic. Zapłacił 193 000 marek za prawie 189 hektarów. Wcześniej majątek należał do von Thina, naczelnika okręgu. [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1)
+
+### Pięć kościołów w jedną noc
+
+Paul Rettke w ciągu jednej nocy okradł pięć kościołów: w Człuchowie, [Jęcznikach](https://adamzorib.github.io/jeczniki/), [Rychnowach](https://adamzorib.github.io/rychnowy/), Lichtenhagen i [Wierzchowie](https://adamzorib.github.io/wierzchowo/). W koszu w jego berlińskim mieszkaniu znaleziono dużo skradzionych rzeczy, także złotych i srebrnych. Twierdził, że dał mu je na przechowanie ślusarz Müller. Takiego ślusarza nie znaleziono. Sąd w Chojnicach dał mu pięć lat. Znamy tę sprawę z niemieckiej gazety wydawanej w Pensylwanii w 1915 roku. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
 ### Bez egzaminu ustnego
 
@@ -356,13 +356,13 @@ W 1947 roku ogłoszono nazwę Ględowo. [57](https://polona.pl/preview/c6677c8
 
 W 1965 roku rolnik Kazimierz Adwent napisał do gazety. „W naszej wsi silosów jest wiele, ale świecą pustką”. Gospodarze mówili, że nie mają co kisić. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66043) Dwadzieścia lat później Zofia i Kazimierz Adwentowie dostali srebrny medal „Za zasługi dla obronności kraju”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3452)
 
-### Znowu kuźnia
-
-W 1985 roku w dawnej kuźni działała stolarnia spółdzielni inwalidów. Pracowały w niej dwie osoby. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373)
-
 ### Dwa złote
 
 W 1970 roku czytelniczka zapytała, dlaczego dziecko płaci za autobus do Człuchowa tyle co dorosły. Odpowiedziano, że dwa złote to najniższa opłata. Połowy z niej nie ma. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70451)
+
+### Znowu kuźnia
+
+W 1985 roku w dawnej kuźni działała stolarnia spółdzielni inwalidów. Pracowały w niej dwie osoby. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3373)
 
 ### Skrzaty
 
