@@ -210,7 +210,7 @@ Paul Rettke w ciągu jednej nocy okradł pięć kościołów: w Człuchowie, [
 
 ### Augusthof idzie na sprzedaż
 
-Pod koniec marca 1907 roku gazeta podała, że majątek Augusthof, dziś Augustowo koło Ględowa, kupił Friedrich Bigalke z Chojnic. Zapłacił 193 000 marek za prawie 189 hektarów. Wcześniej majątek należał do von Thina, naczelnika okręgu. [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1)
+Pod koniec marca 1907 roku gazeta podała, że majątek Augusthof, dziś Augustowo koło Ględowa, kupił Friedrich Bigalke z Chojnic. Zapłacił 193 000 marek za prawie 189 hektarów. Wcześniej majątek należał do von Thina, naczelnika okręgu. [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1)
 
 ### Bez egzaminu ustnego
 
@@ -220,7 +220,15 @@ Johannes Dobrindt, syn gospodarza, zaczynał w [Debrznie](https://adamzorib.gith
 
 ### Śmierć w hotelu
 
-We wtorek, 24 września 1912 roku, Leo Otto sprzedał swój majątek w Ględowie. Było tego ponad 450 mórg, czyli około 115 hektarów. Kupili go właściciele młyna parowego w [Człuchowie](https://adamzorib.github.io/czluchow/), bracia Neumann. Gazeta wydrukowała ich nazwisko jako „Naumann”. Zapłacili ponad 300 000 marek. Następnego dnia Ottona znaleziono martwego w pokoju hotelowym. Umarł najpewniej na serce. Nie miał żony. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) Czy był krewnym Theodora Otto, teologa ze wsi, nie wiemy.
+We wtorek, 24 września 1912 roku, Leo Otto sprzedał swój majątek w Ględowie. Było tego ponad 450 mórg, czyli około 115 hektarów. Kupili go właściciele młyna parowego w [Człuchowie](https://adamzorib.github.io/czluchow/), bracia Neumann. Gazeta wydrukowała ich nazwisko jako „Naumann”. Zapłacili ponad 300 000 marek. Następnego dnia Ottona znaleziono martwego w pokoju hotelowym. Umarł najpewniej na serce. Nie miał żony. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) Czy był krewnym Theodora Otto, teologa ze wsi, nie wiemy.
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 78 wpisów z miejscem Lichtenhagen w powiecie człuchowskim. To 67 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 20 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [107](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Alois Voelz. Z 1915 roku: Scherer (bez imienia), Paul Rahmel, Ignatz Riemer, Franz Grunau I, Franz Schewe, Bernhard Gläser, Paul Lemanschik. Z 1916 roku: Johann Rahmel, Franz Mischnik, Taddäus Riemer, Albert Dummer, Bruno Paulus, Bernhard Hinz. Z 1917 roku: Franz Richter II, Karl Wilke. Z 1918 roku: Emil Becker, Paul Buchholz, Franz Meier, Konrad Konitzer. [107](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Gustav Becker trafił na listy cztery razy, zawsze jako ranny: w maju 1916, w październiku 1917, w grudniu 1918 i w marcu 1919 roku. Czy to wciąż ten sam człowiek, nie wiemy. [107](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Szkoła i rysunek
 
@@ -387,6 +395,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 VIII 1911** — Upada spółka mięsna przy dworcu. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
 
 **IX 1912** — Leo Otto sprzedaje majątek i umiera następnego dnia. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1)
+
+**1914–1919** — Listy strat z wojny. Przy 20 nazwiskach słowo „nie żyje”. [107](https://doi.org/10.5281/zenodo.18330751)
 
 **1915** — Gazeta z Pensylwanii pisze o włamaniach. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
@@ -903,6 +913,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [„Die Presse”, Toruń, nr 60, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_060_166101/page/n5) · DE  
    Upadłość spółdzielni w Ględowie, 6 marca 1911 roku. W nagłówku wiadomości omyłkowo 8 maja zamiast 8 marca — Odczyt ze skanu · XII 2026
+
+107. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 78 wpisów z miejscem Lichtenhagen, Kreis Schlochau, 67 różnych nazwisk z imieniem, 20 ze słowem „tot”. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
