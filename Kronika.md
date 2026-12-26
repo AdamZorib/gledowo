@@ -434,6 +434,12 @@ Na początku września 2006 roku jeźdźcy szykowali się do dwudniowego rajdu 
 
 We wrześniu 2006 roku gmina Człuchów świętowała dożynki na stadionie w Ględowie. Miejscowy wieniec miał kształt ula. Zajął trzecie miejsce. Dorośli lepili pierogi na czas, piłowali, rąbali i strzelali z bata do kurzego jaja. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
 
+### „A teraz jest”
+
+Od Jeziora Rychnowskiego odchodził płytki rów. Okonie i szczupaki składały w nim ikrę. Z czasem zarósł krzakami i drzewami. Słońce do niego nie docierało i ikra się nie wygrzewała. Kiedy woda w jeziorze opadała, młode ryby nie mogły wypłynąć i najczęściej zjadały je ptaki. [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059)
+
+Pewien rolnik z Ględowa, wędkarz „od zawsze”, nie mógł na to dłużej patrzeć. Przez dwa lata wycinał chaszcze i czyścił brzeg. Zrobił też naturalny filtr, który oczyszczał wodę z sinic, czyli bakterii żyjących w wodzie. Z jednej strony rowu była drewniana barierka, żeby nikt nie wpadł do wody. „Tu przez wiele lat nie było widać okonka. A teraz jest”, powiedział gazecie w czerwcu 2007 roku. Miał nadzieję, że kiedyś złowi w tym jeziorze suma. [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059)
+
 ### Purchawka jak głowa
 
 We wrześniu 2008 roku mieszkanka Ględowa znalazła coś w swoim ogródku. Myślała, że to nadmuchana foliowa siatka. Była to purchawka wielkości ludzkiej głowy. Ważyła ponad kilogram. „Całe szczęście, że nikt wcześniej na nią nie nadepnął”, śmiała się. „Bo jakby wybuchła...”. Grzyb wykopano. Z ciekawości chciała patrzeć, co się z nim dalej stanie. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
@@ -597,6 +603,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 IX 2006** — Gazeta pisze o rocznicy Klubu Jeździeckiego „Galop”. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
 
 **IX 2006** — Gminne dożynki w Ględowie, wieniec w kształcie ula. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+**VI 2007** — Gazeta opisuje rolnika, który przywrócił tarlisko w jeziorze. [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059)
 
 **IX 2008** — Purchawka z ogródka waży ponad kilogram. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
 
@@ -1236,6 +1244,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 155. [„Die Presse”, Toruń, nr 105, V 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_105_170079/page/n7) · DE  
    Ogłoszenie izby rolniczej: sprzedaż koni z Holandii. — Odczyt ze skanu · XII 2026
+
+156. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) · PL  
+   S. 4: rolnik z Ględowa przywrócił tarlisko w Jeziorze Rychnowskim. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
