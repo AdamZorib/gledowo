@@ -248,6 +248,12 @@ Jesienią tego samego roku w Chojnicach powstał związek wyborczy liberałów,
 
 W nocy na 21 października 1904 roku szesnastoletni chłopak, oddany tu na służbę przez opiekę z Gdańska, podpalił stodołę gospodarza. Podobno mścił się za to, jak go traktowano. Spłonęło 39 owiec, osiem gęsi, dwoje sań i całe zboże. Sąd dał mu trzy lata i cztery miesiące. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up)
 
+### Mleczarnia na spółkę z Dębnicą
+
+20 sierpnia 1906 roku rolnicy z Ględowa i [Dębnicy](https://adamzorib.github.io/debnica/) podpisali statut spółdzielni mleczarskiej. Siedzibę miała w Ględowie, ale przewodniczył jej Otto Giesel z Dębnicy. Zastępował go Franz Semrau z Ględowa. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46M7UF332NA2MR57OU5FB7ANABUJLKYG?issuepage=27) To najpewniej on jedenaście lat wcześniej stracił dom i stodoły w pożarze.
+
+W kwietniu 1936 roku siedzibę przeniesiono do [Człuchowa](https://adamzorib.github.io/czluchow/). [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E55TFQ7NIP5Q4DBCAJJCM7UTOEVCA46F?issuepage=31) Nazwa z Ględowem została jeszcze osiem lat. W kwietniu 1944 roku członkowie zmienili ją na „Raiffeisen-Molkerei Schlochau”. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D2TAAHYQLM7AT7KE4ZSFQU45Z5ZYULWB?issuepage=6)
+
 ### Augusthof idzie na sprzedaż
 
 Pod koniec marca 1907 roku gazeta podała, że majątek Augusthof, dziś Augustowo koło Ględowa, kupił Friedrich Bigalke z Chojnic. Zapłacił 193 000 marek za prawie 189 hektarów. Wcześniej majątek należał do von Thina, naczelnika okręgu. [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1)
@@ -271,6 +277,8 @@ Zaczął to dziedzic, doktor von Ganse. Na ziemi Ględowa zbudował z pomocą s
 Kierownik poszedł do sądu. Przyniósł pisemne zapewnienia dwóch rzeźników, którzy skupowali dla firmy bydło. Twierdzili, że przez szparę w drzwiach usłyszeli słowa von Gansego i Spohna. Obaj dziedzice zaprzeczyli pod przysięgą. Sąd w Chojnicach uznał, że zapewnienia były nieprawdziwe, i skazał rzeźników na pół roku więzienia. Bronił ich Wolfgang Heine, adwokat z Berlina i poseł socjaldemokratów. Gazeta opisała to 8 maja 1911 roku. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) Co dokładnie mieli usłyszeć, nie napisała.
 
 29 maja 1911 roku rzeźnia z pięcioma hektarami ziemi miała iść na licytację. W księdze gruntów jako właściciel stała Zachodniopruska Spółka Zbytu Produktów. To najpewniej ta firma, której upadłość ogłoszono w marcu. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HO5MOAGS3P6EF6HSG6EWB56HKNP77B6D?issuepage=14) [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_060_166101/page/n5) W sierpniu upadła też spółka Ostdeutsche Fleischindustrie. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293) Kto kupił rzeźnię, nie wiemy.
+
+Ogłoszenia sądu podają kilka dat i nazwisk. Umowę pierwszej spółki podpisano 27 marca 1907 roku. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G6XGHC5T7B5VQIEX4BLHZ2LU6J4C5NN6?issuepage=35) Drugą, Ostdeutsche Fleischindustrie, założono 17 i 18 maja 1909 roku z kapitałem 95 tysięcy marek. Kierował nią kupiec Friedrich Kohlberg z Halle, miasta w pruskiej prowincji Saksonia. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TE2VNTMX6SBORNXDJ2SG6WBDF3WNEAQO?issuepage=28) To najpewniej on był „kierownikiem z Saksonii”. W lutym 1910 roku odszedł, a jego miejsce zajął dziedzic Leonhard Spohn z [Raciniewa](https://adamzorib.github.io/raciniewo/). [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MFY6BLNKJ77C5ODHVSNJ3UOVFK6MFGW?issuepage=30) Upadłość tej spółki zamknięto dopiero 3 kwietnia 1918 roku, po prawie siedmiu latach. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MI3NCC3S5SCYDP6L6DR2CPDFJLATX57T?issuepage=30)
 
 ### Śmierć w hotelu
 
@@ -506,6 +514,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 X 1904** — Podpalenie. Ginie 39 owiec. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549527/page/n1/mode/1up)
 
+**20 VIII 1906** — Statut spółdzielni mleczarskiej. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46M7UF332NA2MR57OU5FB7ANABUJLKYG?issuepage=27)
+
 **III 1907** — Friedrich Bigalke kupuje majątek Augusthof. [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1)
 
 **30 VI 1910** — Rzeźnia z Ględowa ogłasza ceny w Królewcu. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M6WLY2ZFDVK2UBA5MATWXMTNWCTJQM6R?issuepage=4)
@@ -529,6 +539,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1937** — Rysunek kościoła w kalendarzu. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1937_300.207911863/page/n6/mode/1up)
 
 **V 1939** — W Augusthof powstaje osiedle dla członków SA. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UOYHH63EYSDN43SA5JPHKCU6DIQCKTNQ?issuepage=3)
+
+**22 IV 1944** — Mleczarnia zmienia nazwę na „Raiffeisen-Molkerei Schlochau”. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D2TAAHYQLM7AT7KE4ZSFQU45Z5ZYULWB?issuepage=6)
 
 **14 IX 1947** — 35 rodzin polskich i 12 ukraińskich. [56](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -1166,6 +1178,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 145. [Königlich Preußischer Staats-Anzeiger, 27 VI 1854](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q7ELQMO46PHRNGZUAVCBVPBI774GSR66?issuepage=5) · DE  
    licytacja gospodarstwa nr 16 — Odczyt ze skanu · XII 2026
+
+146. [Deutscher Reichsanzeiger, 8 IX 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46M7UF332NA2MR57OU5FB7ANABUJLKYG?issuepage=27) · DE  
+   S. 27: wpis spółdzielni mleczarskiej w Ględowie, statut i zarząd. — Odczyt ze skanu · XII 2026
+
+147. [Deutscher Reichsanzeiger, 12 III 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G6XGHC5T7B5VQIEX4BLHZ2LU6J4C5NN6?issuepage=35) · DE  
+   S. 35: pierwsza spółka rzeźni, umowa z 27 III 1907 i podniesiony kapitał. — Odczyt ze skanu · XII 2026
+
+148. [Deutscher Reichsanzeiger, 5 VI 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TE2VNTMX6SBORNXDJ2SG6WBDF3WNEAQO?issuepage=28) · DE  
+   S. 28: wpis spółki Ostdeutsche Fleischindustrie, kapitał i kierownik. — Odczyt ze skanu · XII 2026
+
+149. [Deutscher Reichsanzeiger, 1 III 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MFY6BLNKJ77C5ODHVSNJ3UOVFK6MFGW?issuepage=30) · DE  
+   S. 30: Kohlberg odchodzi, kierownikiem zostaje Leonhard Spohn, uchwała z 17 lutego. — Odczyt ze skanu · XII 2026
+
+150. [Deutscher Reichsanzeiger, 18 IV 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MI3NCC3S5SCYDP6L6DR2CPDFJLATX57T?issuepage=30) · DE  
+   S. 30: koniec upadłości tej spółki 3 kwietnia. — Odczyt ze skanu · XII 2026
+
+151. [Deutscher Reichsanzeiger, 6 VII 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E55TFQ7NIP5Q4DBCAJJCM7UTOEVCA46F?issuepage=31) · DE  
+   S. 31: siedziba spółdzielni mleczarskiej jest odtąd w Człuchowie. — Odczyt ze skanu · XII 2026
+
+152. [Deutscher Reichsanzeiger, 5 VI 1944](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D2TAAHYQLM7AT7KE4ZSFQU45Z5ZYULWB?issuepage=6) · DE  
+   S. 6: spółdzielnia dostaje nową nazwę uchwałą z 22 kwietnia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
