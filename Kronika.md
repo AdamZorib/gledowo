@@ -1108,7 +1108,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Poseł do Reichstagu z okręgu Człuchów–Złotów w latach 1903–1907 — Sprawdzone · XII 2026
 
 126. [Dortmunder Zeitung, 28 X 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E2EKNVFXUZ6WKAPQWTTJUGF2LSOOG2NY?issuepage=1) · DE  
-   s. 1: liberalny związek wyborczy w Chojnicach pod kierunkiem Weinberga z Ględowa — Tekst rozpoznany maszynowo · XII 2026
+   s. 1: liberalny związek wyborczy w Chojnicach pod kierunkiem Weinberga z Ględowa — Odczyt ze skanu · XII 2026
 
 127. [Königsberger Hartungsche Zeitung, 30 VI 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M6WLY2ZFDVK2UBA5MATWXMTNWCTJQM6R?issuepage=4) · DE  
    s. 4: ogłoszenie firmy Ostdeutsche Fleischindustrie z cenami. Skan obejrzany — Odczyt ze skanu · XII 2026
