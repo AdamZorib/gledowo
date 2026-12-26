@@ -34,7 +34,7 @@ Gospodarze płacili z każdego łanu pół [grzywny](https://adamzorib.github.i
 
 W 1570 roku wieś miała kościół, karczmę i dwóch rzemieślników. Uprawiano 44 łany, a cztery należały do księdza. O pustych rejestr nie wspomina. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up)
 
-W tym samym roku starosta Stanisław Latalski oddał parafię w Człuchowie ewangelickiemu kaznodziei Janowi Elhardowi. Dołożył mu sześć wiejskich kościołów, także ten w Lichtenhagen. [4](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854) Na początku XVII wieku katolicy je odzyskali. Jedni autorzy podają rok 1609, inni 1617. [5](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) [75](http://archiwum.ugczluchow.pl/rys-historyczny-gledowo.html)
+W tym samym roku starosta Stanisław Latalski oddał parafię w Człuchowie ewangelickiemu kaznodziei Janowi Elardowi. Dołożył mu sześć wiejskich kościołów, także ten w Lichtenhagen. [4](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854) Na początku XVII wieku katolicy je odzyskali. Jedni autorzy podają rok 1609, inni 1617. [5](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) [75](http://archiwum.ugczluchow.pl/rys-historyczny-gledowo.html)
 
 ### Młynarz z psami
 
@@ -362,7 +362,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1570** — 44 uprawiane łany. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up)
 
-**XI 1570** — Kościół dostaje ewangelicki kaznodzieja Elhard. [4](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854)
+**XI 1570** — Kościół dostaje ewangelicki kaznodzieja Elard. [4](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854)
 
 **3 III 1598** — Hans Bonin kupuje młyn pod Wierzchowem. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
