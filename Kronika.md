@@ -302,6 +302,8 @@ W czasie pierwszej wojny światowej wojsko zabierało rolnikom konie. W 1917 
 
 Kupić mógł tylko ten, kto udowodnił, że wojsko wzięło mu konie. Zawodowi handlarze nie mogli kupować. Konie zbadał urzędowy weterynarz. Gdyby któryś padł w ciągu czterech tygodni na chorobę, którą miał już przy zakupie, izba oddawała 70 procent ceny. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_105_170079/page/n7) Ile koni sprzedano i za ile, nie wiemy.
 
+Rok później znowu zapowiedziano u Rahmela licytację, na sobotę 6 lipca 1918 roku. Miało być około 30 źrebiąt z Holandii. Tym razem miano je sprzedawać bez żadnej gwarancji. Uzdę i kantar kupujący miał przynieść ze sobą. [157](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_146_170448/page/n5)
+
 ![Konie z Holandii](assets/u_konie1917.webp)
 
 „Sprzedaż holenderskich koni”. W Ględowie (Lichtenhagen) u Rahmela 8 maja w południe, około 35 koni. Niżej druga licytacja, koło Tczewa. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_105_170079/page/n7)
@@ -559,6 +561,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1915** — Gazeta z Pensylwanii pisze o włamaniach. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
 **8 V 1917** — Na ten dzień zapowiedziano licytację koni z Holandii. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_105_170079/page/n7)
+
+**6 VII 1918** — Na ten dzień znowu zapowiedziano licytację koni z Holandii. [157](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_146_170448/page/n5)
 
 **IV 1919** — Oddział ochotników szuka lekarza. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7IBHZ5BG2YGDVLY2URARNSHPWC4O3EP?issuepage=11)
 
@@ -1247,6 +1251,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 156. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) · PL  
    S. 4: rolnik z Ględowa przywrócił tarlisko w Jeziorze Rychnowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+157. [„Die Presse”, Toruń, nr 146, czerwiec 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_146_170448/page/n5) · DE  
+   Ogłoszenie izby rolniczej o licytacjach źrebiąt z Holandii. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
