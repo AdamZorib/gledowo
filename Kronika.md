@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Małe jezioro w brzezinie
 
-Ględowo leży na wschód od [Człuchowa](https://adamzorib.github.io/czluchow/), za jeziorem. Do 1945 roku nazywało się Lichtenhagen. Wieża tutejszego kościoła stoi na dolnej ścianie z polnych kamieni. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [76](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
+Ględowo leży na wschód od Człuchowa, za jeziorem. Do 1945 roku nazywało się Lichtenhagen. Wieża tutejszego kościoła stoi na dolnej ścianie z polnych kamieni. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [76](https://commons.wikimedia.org/wiki/Category:Saint_Mary_church_in_Gl%C4%99dowo)
 
 ### Szesnaście dawnych osad
 
@@ -154,7 +154,7 @@ W tym samym roku maturę w Chojnicach zdał Theodor Otto, syn właściciela ma
 
 W listopadzie 1889 roku dwaj przedsiębiorcy z Darłowa budowali przy dworcu tartak parowy. Gazeta napisała, że takie tartaki rosną tu „jak grzyby z ziemi”. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85224)
 
-Działała tam też spółdzielnia rzeźników. Latem 1910 roku oszust zamówił w niej 25 funtów smalcu i 25 funtów słoniny. Kierownik mówił w sądzie, że zaufał, bo firma miała długą nazwę, a list był stanowczy. Smalec sprzedano potem taniej, niż kosztował. Sprawa wyszła na procesie w lipcu 1911 roku. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) W sierpniu 1911 roku upadła spółka mięsna przy dworcu, Ostdeutsche Fleisch-Industrie. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
+Działała tam też spółdzielnia rzeźników. Latem 1910 roku oszust zamówił w niej 25 funtów smalcu i 25 funtów słoniny. Kierownik mówił w sądzie, że zaufał, bo firma miała długą nazwę, a list był stanowczy. Smalec sprzedano potem taniej, niż kosztował. Sprawa wyszła na procesie w lipcu 1911 roku. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) Wcześniej, 6 marca 1911 roku, ogłoszono upadłość innej firmy z Ględowa: Zachodniopruskiej Spółdzielni Zbytu Produktów. Chodziło najpewniej o produkty rolne. Jej majątkiem miał się zająć Spohn, dziedzic z [Raciniewa](https://adamzorib.github.io/raciniewo/). [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_060_166101/page/n5) Kierownik spółdzielni rzeźników też nazywał się Spohn. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) Czy to ten sam człowiek i czy te firmy były ze sobą związane, nie wiemy. W sierpniu tego samego roku upadła spółka mięsna przy dworcu, Ostdeutsche Fleisch-Industrie. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
 
 ### Wozy w stawie
 
@@ -217,6 +217,10 @@ Pod koniec marca 1907 roku gazeta podała, że majątek Augusthof, dziś August
 Alexius i Franz Paulusowie, synowie nauczyciela z Ględowa, urodzili się tu w 1888 i 1889 roku. Obaj zdali maturę w Chojnicach i obu zwolniono z egzaminu ustnego. Alexius wybrał w 1907 roku teologię, a Franz dwa lata później filologię. [84](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) [85](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333/page/n16)
 
 Johannes Dobrindt, syn gospodarza, zaczynał w [Debrznie](https://adamzorib.github.io/debrzno/). W 1907 roku zdał maturę w Chojnicach i wybrał medycynę. [87](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n12) [88](https://archive.org/details/kpbc.umk.pl.594_konitz_konigliches_1908_001_213325/page/n18)
+
+### Śmierć w hotelu
+
+We wtorek, 24 września 1912 roku, Leo Otto sprzedał swój majątek w Ględowie. Było tego ponad 450 mórg, czyli około 115 hektarów. Kupili go właściciele młyna parowego w [Człuchowie](https://adamzorib.github.io/czluchow/), bracia Neumann. Gazeta wydrukowała ich nazwisko jako „Naumann”. Zapłacili ponad 300 000 marek. Następnego dnia Ottona znaleziono martwego w pokoju hotelowym. Umarł najpewniej na serce. Nie miał żony. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) Czy był krewnym Theodora Otto, teologa ze wsi, nie wiemy.
 
 ## 1918–1945 · Szkoła i rysunek
 
@@ -381,6 +385,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1910** — Spis: 578 mieszkańców. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 **15 VIII 1911** — Upada spółka mięsna przy dworcu. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
+
+**IX 1912** — Leo Otto sprzedaje majątek i umiera następnego dnia. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1)
 
 **1915** — Gazeta z Pensylwanii pisze o włamaniach. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
 
@@ -891,6 +897,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 104. [„Der Gesellige”, Grudziądz, nr 251, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_251_259312/page/n2) · DE  
    Wiadomość z Człuchowa z 24 października: otwarcie szkoły w Ględowie — Odczyt ze skanu · XII 2026
+
+105. [„Die Presse”, Toruń, nr 228, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) · DE  
+   Wiadomość z 26 września: Leo Otto sprzedaje majątek i umiera w hotelu — Odczyt ze skanu · XII 2026
+
+106. [„Die Presse”, Toruń, nr 60, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_060_166101/page/n5) · DE  
+   Upadłość spółdzielni w Ględowie, 6 marca 1911 roku. W nagłówku wiadomości omyłkowo 8 maja zamiast 8 marca — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
