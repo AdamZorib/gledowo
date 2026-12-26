@@ -382,6 +382,8 @@ Od 1996 roku wieś ma w lipcu Święto Młodości. [66](https://bibliotekacyfr
 
 We wrześniu 2002 roku około 250 osób ruszyło z Człuchowa do sanktuarium w Zamartem. Była to pierwsza taka pielgrzymka. Cztery kilometry do Ględowa przeszli w 55 minut. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
+Rok później szło już 450 osób, z Człuchowa, Ględowa i [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Tam i z powrotem było 25 kilometrów. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
+
 ### Rola dla każdego
 
 W 2002 roku szkoła w Ględowie miała szesnaścioro uczniów. Jedenaścioro chodziło do trzeciej klasy, pięcioro do pierwszej. Często mieli lekcje razem. Troje dojeżdżało z Przytoka, Skarszewa i Dębnicy. W grudniu wystawili jasełka i zagrali w nich wszyscy. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67452)
@@ -541,6 +543,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 2002** — Pierwsza pielgrzymka z Człuchowa do Zamartego. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
 **XII 2002** — Jasełka w szkole z szesnaściorgiem uczniów. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67452)
+
+**IX 2003** — Gazeta o drugiej pielgrzymce do Zamartego. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582)
 
 **VI 2006** — Sołtys wykopuje pocisk. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589)
 
@@ -1150,6 +1154,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 143. [Thorner Presse, nr 12, 15 I 1885](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) · DE  
    Wiadomość z Człuchowa z 12 stycznia: pociąg z Chojnic wykolejony w śnieżycy koło Rychnów, za „Danziger Zeitung” — Odczyt ze skanu · XII 2026
+
+144. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003, nr 37 (254)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
+   S. 6: druga pielgrzymka z Człuchowa do Zamartego. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
