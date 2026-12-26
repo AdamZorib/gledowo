@@ -132,9 +132,27 @@ August Conrad skończył seminarium nauczycielskie w Grudziądzu w 1843 roku.
 
 17 kwietnia 1894 roku zebrali się nauczyciele z okręgu, najpewniej w szkole w Ględowie. Miejsca gazeta nie podała. Hannemann z [Jęcznik Wielkich](https://adamzorib.github.io/jeczniki/) poprowadził dla nich pokazową lekcję. Uczył chłopców z Ględowa czterech sposobów szczepienia drzew owocowych. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_092_246864/page/n4)
 
+### Kto pilnował szkół
+
+Bauer z Ględowa był naczelnikiem okręgu. W imieniu urzędu pilnował też szkół w Ględowie i [Rychnowach](https://adamzorib.github.io/rychnowy/) oraz katolickiej szkoły w [Dębnicy](https://adamzorib.github.io/debnica/). Na początku grudnia 1885 roku dziennik urzędowy podał, że Bauer nie żyje, a jego szkoły przejmują inni. Dębnicę wziął inspektor Treichel z Człuchowa, a Ględowo i Rychnowy inspektor Gerner z [Debrzna](https://adamzorib.github.io/debrzno/). [109](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1548) Kiedy Bauer umarł, nie napisano.
+
+![„Bauer in Lichtenhagen”](assets/u_bauer1885.webp)
+
+Po polsku: Bauer w Ględowie. Urząd wyznacza, kto przejmie po nim szkoły. [109](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1548)
+
 ### Trzeci raz w tym roku
 
 We wrześniu 1886 roku w ogrodzie Platha pod wsią róża zakwitła trzeci raz w roku. Obok stały w kwiecie wiśnie. Gazeta tłumaczyła to upałem. [24](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_221_139730)
+
+### Niebieska chusta w kratę
+
+Latem 1887 roku w Ględowie był oddział ludzi z zakładu poprawczego w Chojnicach. Co tu robił, nie wiemy. 24 lipca uciekł z niego Franz Ziehlke, czeladnik piekarski, 29 lat. [110](https://archive.org/details/pbc.gda.pl.Nr_031_73427/page/n1)
+
+![„Außendetachement Lichtenhagen”](assets/u_korygent1887.webp)
+
+Po polsku: oddział w Ględowie. Początek listu gończego za Franzem Ziehlkem. [110](https://archive.org/details/pbc.gda.pl.Nr_031_73427/page/n1)
+
+Dyrektor zakładu opisał go w liście gończym. Był niski, miał 152 centymetry wzrostu, jasne włosy i niebieskie oczy. Mówił po niemiecku i po polsku. Na ubraniu były litery P. B. A., najpewniej skrót nazwy zakładu. Miał też niebieską chustę w kratę, czarną czapkę i białe szelki. [110](https://archive.org/details/pbc.gda.pl.Nr_031_73427/page/n1) Czy go złapano, nie wiemy.
 
 ### Dwa kilometry pieszo
 
@@ -156,6 +174,10 @@ W listopadzie 1889 roku dwaj przedsiębiorcy z Darłowa budowali przy dworcu 
 
 Działała tam też spółdzielnia rzeźników. Latem 1910 roku oszust zamówił w niej 25 funtów smalcu i 25 funtów słoniny. Kierownik mówił w sądzie, że zaufał, bo firma miała długą nazwę, a list był stanowczy. Smalec sprzedano potem taniej, niż kosztował. Sprawa wyszła na procesie w lipcu 1911 roku. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) Wcześniej, 6 marca 1911 roku, ogłoszono upadłość innej firmy z Ględowa: Zachodniopruskiej Spółdzielni Zbytu Produktów. Chodziło najpewniej o produkty rolne. Jej majątkiem miał się zająć Spohn, dziedzic z [Raciniewa](https://adamzorib.github.io/raciniewo/). [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_060_166101/page/n5) Kierownik spółdzielni rzeźników też nazywał się Spohn. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272) Czy to ten sam człowiek i czy te firmy były ze sobą związane, nie wiemy. W sierpniu tego samego roku upadła spółka mięsna przy dworcu, Ostdeutsche Fleisch-Industrie. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
 
+### Ziemniaki z kopca
+
+Gospodarz A. Gläske mieszkał na wybudowaniu, czyli poza wsią. W nocy na 6 grudnia 1891 roku ktoś ukradł mu z kopca w polu ponad dwadzieścia worków ziemniaków. Śladu po złodziejach nie było. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_287_245870/page/n1) Trzy dni później z Człuchowa doniesiono, że żandarm znalazł podejrzanych. Było to małżeństwo z [Kołdowa](https://adamzorib.github.io/koldowo/). W ich piwnicy leżała już tylko część. Resztę, jak napisała gazeta, sprzedano. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_290_245874/page/n4) Czy był potem sąd, nie wiemy.
+
 ### Wozy w stawie
 
 Jesienią 1892 roku parobcy bawili się po swojemu. Wieczorami krzyczeli na drodze, wyjmowali z zawiasów bramy i wpychali gospodarskie wozy do stawu. W październiku weszli na chór w czasie różańca i zagłuszyli modlitwę ulicznymi piosenkami. Nabożeństwo przerwano, a kościół zamknięto. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
@@ -163,6 +185,10 @@ Jesienią 1892 roku parobcy bawili się po swojemu. Wieczorami krzyczeli na dro
 ![Wozy, bramy i różaniec](assets/wozywstawie1892.webp)
 
 Skarga na parobków w gazecie „Der Gesellige”. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
+
+### Noże na zabawie
+
+28 sierpnia 1893 roku wieczorem była we wsi zabawa taneczna. Parobcy pobili się między sobą i poszły w ruch noże. Trzech było ciężko rannych. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n2) O co poszło, gazeta nie napisała.
 
 ### Nocny pożar
 
@@ -188,7 +214,7 @@ Notatka w gazecie „Der Gesellige”. [37](https://archive.org/details/kpbc.um
 
 ### Dwie klasy
 
-24 października 1898 roku uroczyście otwarto w Ględowie nową szkołę. Miała dwie klasy. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_251_259312/page/n2) Jedenaście lat wcześniej wieś miała jedną klasę, a w niej 98 dzieci. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+24 października 1898 roku uroczyście otwarto w Ględowie nową szkołę. Miała dwie klasy. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_251_259312/page/n2) Jedenaście lat wcześniej wieś miała jedną klasę, a w niej 98 dzieci. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) W 1900 roku szkoła miała dwie posady nauczycieli i była już wspólna dla katolików i ewangelików. [108](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Pierwszy obchód
 
@@ -199,6 +225,10 @@ W Sieroczynie, niedaleko jakiegoś gospodarstwa, usiadł w śniegu, żeby odpo
 ![„Zamarzł na pierwszym obchodzie”](assets/listonosz1900.webp)
 
 Notatka z Człuchowa w toruńskiej gazecie. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_043_163308/page/n2/mode/1up)
+
+### W drodze do krewnych
+
+27 października 1900 roku wieczorem starsza kobieta jechała koleją do krewnych w Ględowie. Na dworcu w Wierzchowie wyskoczyła z pociągu, który już ruszył. Straciła nogę. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_256_260935/page/n5) Opisujemy to w [kronice Wierzchowa](https://adamzorib.github.io/wierzchowo/#skok1900).
 
 ### Trzydzieści dziewięć owiec
 
@@ -216,7 +246,7 @@ Pod koniec marca 1907 roku gazeta podała, że majątek Augusthof, dziś August
 
 Alexius i Franz Paulusowie, synowie nauczyciela z Ględowa, urodzili się tu w 1888 i 1889 roku. Obaj zdali maturę w Chojnicach i obu zwolniono z egzaminu ustnego. Alexius wybrał w 1907 roku teologię, a Franz dwa lata później filologię. [84](https://archive.org/details/kpbc.umk.pl.593_konitz_konigliches_1907_001_213271/page/n21) [85](https://archive.org/details/kpbc.umk.pl.595_konitz_konigliches_1909_001_213333/page/n16)
 
-Johannes Dobrindt, syn gospodarza, zaczynał w [Debrznie](https://adamzorib.github.io/debrzno/). W 1907 roku zdał maturę w Chojnicach i wybrał medycynę. [87](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n12) [88](https://archive.org/details/kpbc.umk.pl.594_konitz_konigliches_1908_001_213325/page/n18)
+Johannes Dobrindt, syn gospodarza, zaczynał w Debrznie. W 1907 roku zdał maturę w Chojnicach i wybrał medycynę. [87](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n12) [88](https://archive.org/details/kpbc.umk.pl.594_konitz_konigliches_1908_001_213325/page/n18)
 
 ### Śmierć w hotelu
 
@@ -362,7 +392,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 II 1880** — Ammon opisuje groby spod żwiru. [22](https://www.digitale-sammlungen.de/de/view/bsb11575735?page=147)
 
+**XII 1885** — Inspektorzy przejmują szkoły po zmarłym Bauerze. [109](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1548)
+
 **IX 1886** — Róża kwitnie trzeci raz w roku. [24](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_221_139730)
+
+**24 VII 1887** — Franz Ziehlke ucieka z oddziału zakładu poprawczego. [110](https://archive.org/details/pbc.gda.pl.Nr_031_73427/page/n1)
 
 **VIII 1888** — Zawala się most kolejowy. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282692/page/n2/mode/1up)
 
@@ -370,7 +404,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1889** — Budowa tartaku przy dworcu. [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85224)
 
+**6 XII 1891** — W nocy ktoś kradnie ziemniaki z kopca Gläskego. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_287_245870/page/n1)
+
 **X 1892** — Wozy w stawie i zamknięty kościół. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_247_246003/page/n4/mode/1up)
+
+**28 VIII 1893** — Bójka na noże w czasie zabawy. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n2)
 
 **14 VI 1894** — Landrat pisze o dworcu. [34](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
 
@@ -916,6 +954,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 78 wpisów z miejscem Lichtenhagen, Kreis Schlochau, 67 różnych nazwisk z imieniem, 20 ze słowem „tot”. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+108. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 49: szkoła w Lichtenhagen wspólna dla wyznań („par.”), dwie posady nauczycieli. Wykaz składek do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+109. [Amtsblatt der Kgl. Regierung zu Marienwerder, nr 48, 1885](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1548) · DE  
+   S. 312: po śmierci Bauera z Lichtenhagen, Kreis Schlochau, nadzór nad katolicką szkołą w Dębnicy oraz nad szkołami w Ględowie i Rychnowach przejmują inspektorzy powiatowi — Odczyt ze skanu · XII 2026
+
+110. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego rejencji gdańskiej, nr 31, 6 VIII 1887](https://archive.org/details/pbc.gda.pl.Nr_031_73427/page/n1) · DE  
+   S. 502, nr 3066: list gończy z 25 lipca za Franzem Ziehlkem, który uciekł z „Außendetachement Lichtenhagen, Kreis Schlochau”, czyli z oddziału zakładu poprawczego — Odczyt ze skanu · XII 2026
+
+111. [„Der Gesellige”, Grudziądz, nr 287, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_287_245870/page/n1) · DE  
+   Wiadomość z Człuchowa z 6 grudnia: tej nocy ktoś ukradł ziemniaki z kopca, sprawców nie znaleziono — Odczyt ze skanu · XII 2026
+
+112. [„Der Gesellige”, Grudziądz, nr 290, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_290_245874/page/n4) · DE  
+   Wiadomość z Człuchowa z 9 grudnia: kradzież ziemniaków z kopca — Odczyt ze skanu · XII 2026
+
+113. [„Der Gesellige”, Grudziądz, nr 204, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_204_246273/page/n2) · DE  
+   Wiadomość z Człuchowa z 29 sierpnia: bójka na zabawie w Lichtenhagen — Odczyt ze skanu · XII 2026
+
+114. [„Der Gesellige”, Grudziądz, nr 256, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_256_260935/page/n5) · DE  
+   Wiadomość z powiatu człuchowskiego z 28 października: wypadek na dworcu Firchau — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
