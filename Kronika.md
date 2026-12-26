@@ -324,6 +324,8 @@ W 1989 roku zuchy z drużyny „Skrzaty” wygrały przegląd śpiewających 
 
 Pierwsza spółdzielnia rolnicza, „Zorza”, rozwiązała się w latach pięćdziesiątych. [58](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6) Następna powstała w 1970 roku. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71545) We wrześniu 2001 roku jej biuro zajęły kobiety, zwolnione z firmy Agrofruit. Firma była im winna pieniądze za ponad dwa miesiące. „Nie wyjdziemy stąd”, powiedziały gazecie. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
 
+W październiku 2001 roku wójt mówił, że gaz mają w gminie już dwie wsie, Ględowo i Kołdowo. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611)
+
 ### Święto Młodości
 
 Od 1996 roku wieś ma w lipcu Święto Młodości. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) W 2005 roku lał deszcz, a bawiono się do nocy. Do losów na loterii stała długa kolejka. Wygrać można było rower, słodycze i olej napędowy. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81946)
@@ -336,15 +338,33 @@ We wrześniu 2002 roku około 250 osób ruszyło z Człuchowa do sanktuarium 
 
 W 2002 roku szkoła w Ględowie miała szesnaścioro uczniów. Jedenaścioro chodziło do trzeciej klasy, pięcioro do pierwszej. Często mieli lekcje razem. Troje dojeżdżało z Przytoka, Skarszewa i Dębnicy. W grudniu wystawili jasełka i zagrali w nich wszyscy. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67452)
 
+W lutym 2003 roku gazeta pisała, że dzieci z Ględowa dojeżdżają też do podstawówki w Wierzchowie. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536)
+
+### Potrzeba tysiąca ludzi
+
+W czerwcu 2006 roku w Ględowie zbierano truskawki. Pole miało 130 hektarów. Gazeta nazwała je największą plantacją w południowej części województwa. Pracowało na nim około pięciuset osób, a potrzeba było około tysiąca. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589)
+
 ### Dżentelmeni
 
 W lipcu 2006 roku, na Święcie Młodości, oldboje Znicza Ględowo zagrali z pierwszoligowymi piłkarkami Victorii Sianów. Prowadzili 6:2, a skończyło się 6:6. „Pod koniec meczu robiliśmy wszystko, żeby doprowadzić do remisu”, śmiał się jeden z nich. W rzutach karnych wygrały kobiety, 5:4. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626) Dwa lata później gazeta wciąż pisała, że piłkarze „okazali się dżentelmenami”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82500)
 
 Na tym samym festynie dwaj garncarze z Człuchowa pomagali każdemu, kto chciał zrobić własny dzbanek. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
 
+### Ul z Ględowa
+
+We wrześniu 2006 roku gmina Człuchów świętowała dożynki na stadionie w Ględowie. Miejscowy wieniec miał kształt ula. Zajął trzecie miejsce. Dorośli lepili pierogi na czas, piłowali, rąbali i strzelali z bata do kurzego jaja. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
 ### Rodzice na scenie
 
 W czerwcu 2010 roku rodzice przedszkolaków zagrali dla dzieci „Czerwonego Kapturka”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
+
+### Trzydzieści wywrotek ziemi
+
+Latem 2010 roku Ględowo miało własną plażę nad Jeziorem Rychnowskim. Sołtys mówił, że mieszkańcy zrobili ją prawie całą sami. Rok wcześniej powstała ścieżka, około 600 metrów od wsi. Droga była bagnista, więc wysypali na nią trzydzieści wywrotek ziemi. Wycięli zarośla, postawili ławki i wiatę. Maszyny pożyczyły gmina i jedna z firm. Przyjeżdżali tu też ludzie z sąsiednich miast. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82640)
+
+Budowano też ścieżkę rowerową do Człuchowa. Przez kilkanaście lat wieś radziła sobie bez niej. Właściciel pola przy szosie zostawiał ludziom trzymetrowy pas do chodzenia, a wieś za darmo pożyczała mu maszyny. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82640)
+
+Stadion, jak mówił sołtys, mieszkańcy zbudowali sami trzydzieści pięć lat wcześniej, czyli około 1975 roku. Teraz gmina go przebudowywała. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82640) Boisko miało być gotowe do końca lipca. W październiku nie było, a wykonawcy rosły kary. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
 
 ### Wieś rośnie
 
@@ -456,13 +476,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 2001** — Byłe pracownice zajmują biuro. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67608)
 
+**X 2001** — Wójt mówi, że Ględowo ma już gaz. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611)
+
 **IX 2002** — Pierwsza pielgrzymka z Człuchowa do Zamartego. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
 **XII 2002** — Jasełka w szkole z szesnaściorgiem uczniów. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67452)
 
 **VI 2006** — Sołtys wykopuje pocisk. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589)
 
+**27 VI 2006** — Gazeta o plantacji truskawek: brakuje połowy zbieraczy. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589)
+
 **VII 2006** — Znicz gra z piłkarkami Victorii Sianów. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
+
+**IX 2006** — Gminne dożynki w Ględowie, wieniec w kształcie ula. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+**VIII 2010** — Gazeta o plaży, którą zrobili mieszkańcy. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82640)
 
 **2021** — Spis: 727 mieszkańców. [79](https://www.polskawliczbach.pl/wies_Gledowo)
 
@@ -975,6 +1003,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 114. [„Der Gesellige”, Grudziądz, nr 256, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_256_260935/page/n5) · DE  
    Wiadomość z powiatu człuchowskiego z 28 października: wypadek na dworcu Firchau — Odczyt ze skanu · XII 2026
+
+115. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 X 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611) · PL  
+   S. 3: wójt mówi, że gaz mają już dwie wsie, Ględowo i Kołdowo. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 II 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) · PL  
+   S. 7: do podstawówki w Wierzchowie dojeżdżają dzieci między innymi z Ględowa. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 VI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81589) · PL  
+   S. 3: przegląd tygodnia za „Dziennikiem Słupskim” z 27 czerwca: plantacja truskawek w Ględowie, 130 hektarów. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) · PL  
+   S. 4: gminne dożynki na stadionie w Ględowie. — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 VIII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82640) · PL  
+   S. 8: cała strona o sołectwie Ględowo, rozmowa z sołtysem. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) · PL  
+   S. 7: spóźniony remont boisk w Ględowie i Polnicy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
