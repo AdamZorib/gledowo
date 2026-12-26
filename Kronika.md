@@ -90,6 +90,10 @@ Spis posłów pruskiego zgromadzenia. [15](https://www.digitale-sammlungen.de/de
 
 15 maja 1845 roku we wsi się paliło. Urząd pochwalił potem Zellera, który budował sikawki i umiał ich używać. [14](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=433) W kwietniu 1852 roku urząd ogłosił, że we wsi jest ospa. [18](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=126)
 
+### Gospodarstwo numer 16
+
+W czerwcu 1854 roku sąd ogłosił licytację gospodarstwa Eduarda Antona de Wediga. Leżało poza wsią, na wybudowaniu. Wyceniono je na 10 414 talarów, 11 srebrnych groszy i 8 fenigów. Termin wyznaczono na 4 stycznia 1855 roku. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q7ELQMO46PHRNGZUAVCBVPBI774GSR66?issuepage=5)
+
 ### Ojciec pyta
 
 W 1863 roku w Berlinie umarł student Johannes Martins, urodzony w [Człuchowie](https://adamzorib.github.io/czluchow/#pojedynek1863). Postrzelił go w pojedynku oficer. Student do ostatniej chwili nie chciał powiedzieć, kto to był. Dał słowo. [19](https://www.digitale-sammlungen.de/de/view/bsb10487708?page=934)
@@ -455,6 +459,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1848** — Sołtys Semrau jest posłem w Berlinie. [15](https://www.digitale-sammlungen.de/de/view/bsb10015002?page=19)
 
 **IV 1852** — Ospa. [18](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=126)
+
+**4 I 1855** — Termin licytacji gospodarstwa de Wediga. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q7ELQMO46PHRNGZUAVCBVPBI774GSR66?issuepage=5)
 
 **29 XI 1863** — Pięć pytań Martinsa w gazecie. [19](https://www.digitale-sammlungen.de/de/view/bsb10487708?page=934)
 
@@ -1157,6 +1163,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 144. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2003, nr 37 (254)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74582) · PL  
    S. 6: druga pielgrzymka z Człuchowa do Zamartego. — Tekst rozpoznany maszynowo · XII 2026
+
+145. [Königlich Preußischer Staats-Anzeiger, 27 VI 1854](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q7ELQMO46PHRNGZUAVCBVPBI774GSR66?issuepage=5) · DE  
+   licytacja gospodarstwa nr 16 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
