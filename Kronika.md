@@ -412,9 +412,21 @@ W lipcu 2006 roku, na Święcie Młodości, oldboje Znicza Ględowo zagrali z�
 
 Na tym samym festynie dwaj garncarze z Człuchowa pomagali każdemu, kto chciał zrobić własny dzbanek. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
 
+### Pogoń za lisią kitą
+
+W sierpniu 2005 roku powstał w Ględowie Klub Jeździecki „Galop”. Zaczęło sześć osób i sześć koni. Rok później miało być po dziesięć. Najmłodszy jeździec miał 14 lat, najstarszy 26. Składek nie było. Nie trzeba było nawet mieć własnego konia. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+
+Klub urządzał hubertusy. Jeden jeździec ucieka z lisią kitą, a reszta go goni. Wygrywa ten, kto ją złapie. Rzeczniczka klubu zapewniała, że żadne zwierzę nigdy przy tym nie ucierpiało. „Galop” miał też kapelana. Był nim proboszcz z [Dębnicy](https://adamzorib.github.io/debnica/). [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+
+Na początku września 2006 roku jeźdźcy szykowali się do dwudniowego rajdu do Krojant. Stoi tam pomnik, który przypomina szarżę 18 Pułku Ułanów Pomorskich z września 1939 roku. Klub jechał tam drugi raz, a niektórzy jego członkowie czwarty, piąty albo nawet szósty. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+
 ### Ul z Ględowa
 
 We wrześniu 2006 roku gmina Człuchów świętowała dożynki na stadionie w Ględowie. Miejscowy wieniec miał kształt ula. Zajął trzecie miejsce. Dorośli lepili pierogi na czas, piłowali, rąbali i strzelali z bata do kurzego jaja. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+### Purchawka jak głowa
+
+We wrześniu 2008 roku mieszkanka Ględowa znalazła coś w swoim ogródku. Myślała, że to nadmuchana foliowa siatka. Była to purchawka wielkości ludzkiej głowy. Ważyła ponad kilogram. „Całe szczęście, że nikt wcześniej na nią nie nadepnął”, śmiała się. „Bo jakby wybuchła...”. Grzyb wykopano. Z ciekawości chciała patrzeć, co się z nim dalej stanie. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
 
 ### Rodzice na scenie
 
@@ -570,7 +582,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 2006** — Znicz gra z piłkarkami Victorii Sianów. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
 
+**1 IX 2006** — Gazeta pisze o rocznicy Klubu Jeździeckiego „Galop”. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631)
+
 **IX 2006** — Gminne dożynki w Ględowie, wieniec w kształcie ula. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633)
+
+**IX 2008** — Purchawka z ogródka waży ponad kilogram. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
 
 **VIII 2010** — Gazeta o plaży, którą zrobili mieszkańcy. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82640)
 
@@ -1199,6 +1215,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 152. [Deutscher Reichsanzeiger, 5 VI 1944](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D2TAAHYQLM7AT7KE4ZSFQU45Z5ZYULWB?issuepage=6) · DE  
    S. 6: spółdzielnia dostaje nową nazwę uchwałą z 22 kwietnia. — Odczyt ze skanu · XII 2026
+
+153. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81631) · PL  
+   S. 2: „Rok w końskim siodle”, Klub Jeździecki „Galop” z Ględowa. — Tekst rozpoznany maszynowo · XII 2026
+
+154. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576) · PL  
+   S. 2: purchawka z ogródka w Ględowie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
