@@ -296,6 +296,16 @@ Na listach z 1914 roku: Alois Voelz. Z 1915 roku: Scherer (bez imienia), Pau
 
 Gustav Becker trafił na listy cztery razy, zawsze jako ranny: w maju 1916, w październiku 1917, w grudniu 1918 i w marcu 1919 roku. Czy to wciąż ten sam człowiek, nie wiemy. [107](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+### Konie z Holandii
+
+W czasie pierwszej wojny światowej wojsko zabierało rolnikom konie. W 1917 roku izba rolnicza Prus Zachodnich sprzedawała im na licytacjach inne, z Holandii. W Ględowie licytację wyznaczono na wtorek 8 maja, w samo południe. Miała się odbyć u Rahmela, naczelnika okręgu. Na sprzedaż było około 35 koni, dwuletnich i trzyletnich. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_105_170079/page/n7)
+
+Kupić mógł tylko ten, kto udowodnił, że wojsko wzięło mu konie. Zawodowi handlarze nie mogli kupować. Konie zbadał urzędowy weterynarz. Gdyby któryś padł w ciągu czterech tygodni na chorobę, którą miał już przy zakupie, izba oddawała 70 procent ceny. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_105_170079/page/n7) Ile koni sprzedano i za ile, nie wiemy.
+
+![Konie z Holandii](assets/u_konie1917.webp)
+
+„Sprzedaż holenderskich koni”. W Ględowie (Lichtenhagen) u Rahmela 8 maja w południe, około 35 koni. Niżej druga licytacja, koło Tczewa. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_105_170079/page/n7)
+
 ## 1918–1945 · Szkoła i rysunek
 
 ### Szukamy młodego lekarza
@@ -541,6 +551,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 20 nazwiskach słowo „nie żyje”. [107](https://doi.org/10.5281/zenodo.18330751)
 
 **1915** — Gazeta z Pensylwanii pisze o włamaniach. [47](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1915-11-18_1)
+
+**8 V 1917** — Na ten dzień zapowiedziano licytację koni z Holandii. [155](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_105_170079/page/n7)
 
 **IV 1919** — Oddział ochotników szuka lekarza. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7IBHZ5BG2YGDVLY2URARNSHPWC4O3EP?issuepage=11)
 
@@ -1221,6 +1233,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 154. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 IX 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576) · PL  
    S. 2: purchawka z ogródka w Ględowie. — Tekst rozpoznany maszynowo · XII 2026
+
+155. [„Die Presse”, Toruń, nr 105, V 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_105_170079/page/n7) · DE  
+   Ogłoszenie izby rolniczej: sprzedaż koni z Holandii. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
