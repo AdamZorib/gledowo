@@ -92,7 +92,7 @@ Spis posłów pruskiego zgromadzenia. [15](https://www.digitale-sammlungen.de/de
 
 ### Ojciec pyta
 
-W 1863 roku w Berlinie umarł student Martins. Postrzelił go w pojedynku oficer. Student do ostatniej chwili nie chciał powiedzieć, kto to był. Dał słowo. [19](https://www.digitale-sammlungen.de/de/view/bsb10487708?page=934)
+W 1863 roku w Berlinie umarł student Johannes Martins, urodzony w [Człuchowie](https://adamzorib.github.io/czluchow/#pojedynek1863). Postrzelił go w pojedynku oficer. Student do ostatniej chwili nie chciał powiedzieć, kto to był. Dał słowo. [19](https://www.digitale-sammlungen.de/de/view/bsb10487708?page=934)
 
 Jego ojciec, urzędnik od spraw rolnych, mieszkał w Lichtenhagen. Ogłosił w gazetach pięć pytań do każdego, kto coś wie. Jak oficer się nazywa i gdzie służy? Czy w lokalu był w mundurze? Czy to jego syna nadepnął i wytrącił mu cygaro, czy może kolegę? „O ile wiem, mój syn nie palił”. Czy powiedział studentowi, że jego miejsce jest za krzesłem, jak u służącego, i nie chciał tego cofnąć, choć wiedział już, że to student? I czy wiedział, że syn ledwie raz w życiu strzelał z pistoletu, a mimo to nie chciał walczyć na rapiery ani szpady? [19](https://www.digitale-sammlungen.de/de/view/bsb10487708?page=934)
 
