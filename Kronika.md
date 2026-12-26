@@ -226,7 +226,7 @@ We wtorek, 24 września 1912 roku, Leo Otto sprzedał swój majątek w Ględow
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 78 wpisów z miejscem Lichtenhagen w powiecie człuchowskim. To 67 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 20 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [107](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Alois Voelz. Z 1915 roku: Scherer (bez imienia), Paul Rahmel, Ignatz Riemer, Franz Grunau I, Franz Schewe, Bernhard Gläser, Paul Lemanschik. Z 1916 roku: Johann Rahmel, Franz Mischnik, Taddäus Riemer, Albert Dummer, Bruno Paulus, Bernhard Hinz. Z 1917 roku: Franz Richter II, Karl Wilke. Z 1918 roku: Emil Becker, Paul Buchholz, Franz Meier, Konrad Konitzer. [107](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1914 roku: Alois Voelz. Z 1915 roku: Scherer (bez imienia), Paul Rahmel, Ignatz Riemer, Franz Grunau I, Franz Schewe, Bernhard Gläser, Paul Lemanschik. Z 1916 roku: Johann Rahmel, Franz Mischnik, Taddäus Riemer, Albert Dummer, Bruno Paulus, Bernhard Hinz. Z 1917 roku: Franz Richter II, Karl Wilke. Z 1918 roku: Emil Becker, Paul Buchholz, Franz Meier, Konrad Konitzer. [107](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Gustav Becker trafił na listy cztery razy, zawsze jako ranny: w maju 1916, w październiku 1917, w grudniu 1918 i w marcu 1919 roku. Czy to wciąż ten sam człowiek, nie wiemy. [107](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -915,7 +915,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Upadłość spółdzielni w Ględowie, 6 marca 1911 roku. W nagłówku wiadomości omyłkowo 8 maja zamiast 8 marca — Odczyt ze skanu · XII 2026
 
 107. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 78 wpisów z miejscem Lichtenhagen, Kreis Schlochau, 67 różnych nazwisk z imieniem, 20 ze słowem „tot”. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 78 wpisów z miejscem Lichtenhagen, Kreis Schlochau, 67 różnych nazwisk z imieniem, 20 ze słowem „tot”. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
