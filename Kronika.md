@@ -214,7 +214,7 @@ Notatka w gazecie „Der Gesellige”. [37](https://archive.org/details/kpbc.um
 
 ### Dwie klasy
 
-24 października 1898 roku uroczyście otwarto w Ględowie nową szkołę. Miała dwie klasy. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_251_259312/page/n2) Jedenaście lat wcześniej wieś miała jedną klasę, a w niej 98 dzieci. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) W 1900 roku szkoła miała dwie posady nauczycieli i była już wspólna dla katolików i ewangelików. [108](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+24 października 1898 roku uroczyście otwarto w Ględowie nową szkołę. Miała dwie klasy. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_251_259312/page/n2) Jedenaście lat wcześniej wieś miała jedną klasę, a w niej 98 dzieci. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) W 1900 roku wieś miała dwie posady nauczycieli, a w urzędowym wykazie wpisano przy niej oba wyznania, katolickie i ewangelickie. [108](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Pierwszy obchód
 
@@ -956,7 +956,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Indeks niemieckich list strat: 78 wpisów z miejscem Lichtenhagen, Kreis Schlochau, 67 różnych nazwisk z imieniem, 20 ze słowem „tot”. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 108. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
-   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 49: szkoła w Lichtenhagen wspólna dla wyznań („par.”), dwie posady nauczycieli. Wykaz składek do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 49: Lichtenhagen, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 109. [Amtsblatt der Kgl. Regierung zu Marienwerder, nr 48, 1885](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1548) · DE  
    S. 312: po śmierci Bauera z Lichtenhagen, Kreis Schlochau, nadzór nad katolicką szkołą w Dębnicy oraz nad szkołami w Ględowie i Rychnowach przejmują inspektorzy powiatowi — Odczyt ze skanu · XII 2026
