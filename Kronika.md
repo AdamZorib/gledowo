@@ -136,7 +136,7 @@ W 1876 roku w Ględowie głosowali także ludzie z Rychnów. Przeciwnicy tyc
 
 ### Pociąg numer 434
 
-11 stycznia 1885 roku przed południem z Chojnic wyjechał pociąg do Szczecinka. Trzy kilometry przed [Człuchowem](https://adamzorib.github.io/czluchow/), koło Ględowa, trafił na wielkie zwały śniegu i wypadł z szyn. Nikomu nic poważnego się nie stało. Z Człuchowa przyjechała druga lokomotywa i zawiozła podróżnych i pocztę dalej, do miasta. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2) Gazeta z Torunia podała inny dzień, 12 stycznia, i inne miejsce, okolice Rychnów. Według niej około dwudziestu podróżnych dojechało do miasta w wagonie bagażowym. [142](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
+11 stycznia 1885 roku przed południem z Chojnic wyjechał pociąg do Szczecinka. Trzy kilometry przed [Człuchowem](https://adamzorib.github.io/czluchow/), koło Ględowa, trafił na wielkie zwały śniegu i wypadł z szyn. Nikomu nic poważnego się nie stało. Z Człuchowa przyjechała druga lokomotywa i zawiozła podróżnych i pocztę dalej, do miasta. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2) Gazeta z Torunia podała inny dzień, 12 stycznia, i inne miejsce, okolice [Rychnów](https://adamzorib.github.io/rychnowy/#pociag). To najpewniej ten sam pociąg. Według niej około dwudziestu podróżnych dojechało do miasta w wagonie bagażowym. [142](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
 
 ### Kto pilnował szkół
 
