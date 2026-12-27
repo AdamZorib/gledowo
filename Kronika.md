@@ -742,7 +742,7 @@ Może przy tym brzegu, w brzezinie, leżało jeziorko Clausa. [1](https://polon
 
 ## Lichtenhagen im Kreis Schlochau
 
-Ględowo, bis 1945 Lichtenhagen, liegt östlich von Schlochau hinter dem See. Am 24. Juni 1376 gab der Komtur Heinrich von Grobitz dem Schulzen Claus 60 Hufen und ein kleines Fischwasser im Birkicht. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1664 waren von 17 Bauern ein ganzer und ein halber übrig, doch in diesem Jahr war ein Schmied zugezogen. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Ględowo, bis 1945 Lichtenhagen, liegt östlich von Schlochau hinter dem See. Am 24. Juni 1376 gab der Komtur Heinrich von Grobitz dem Schulzen Claus 60 Hufen und das Recht, in einem kleinen See im Birkicht zu fischen. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1664 waren von 17 Bauern ein ganzer und ein halber übrig, doch in diesem Jahr war ein Schmied zugezogen. [9](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 1848 saß der Freischulze Semrau in der preußischen Nationalversammlung. [15](https://www.digitale-sammlungen.de/de/view/bsb10015002?page=19) 1863 stellte der Ökonomiekommissar Martins öffentlich fünf Fragen zu dem Offizier, der seinen Sohn im Duell getötet hatte. [19](https://www.digitale-sammlungen.de/de/view/bsb10487708?page=934) Der Bahnhof Schlochau gehörte lange zur Gemeinde Lichtenhagen, obwohl er über zwei Kilometer vom Dorf entfernt lag. [34](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
 
