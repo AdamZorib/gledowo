@@ -12,7 +12,9 @@ W Ględowie archeolodzy znają szesnaście dawnych osad. Aż trzynaście to osa
 
 ### Sołtys Claus
 
-24 czerwca 1376 roku, w dzień świętego Jana, [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Heinrich von Grobitz spisał w Człuchowie dokument dla sołtysa Clausa. Dostał on 60 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan), żeby osadzić na nich ludzi. Dziesięć łanów było jego, bez czynszu, „na wieki”. Należały mu się też jedna trzecia dochodu z sądu i połowa z karczem. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+24 czerwca 1376 roku, w dzień świętego Jana, [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Heinrich von Grobitz spisał w Człuchowie dokument dla sołtysa Clausa. Dostał on 60 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan), żeby osadzić na nich ludzi. Dziesięć łanów było jego, bez czynszu, „na wieki”. Należały mu się też jedna trzecia dochodu z sądu i połowa z karczem. Za to miał służyć w zbroi, gdzie i kiedy zakon będzie tego potrzebował. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-115)
 
 Wieś mogła być jednak starsza niż ten dokument. Zdaniem historyka założył ją pewnie komtur Dietrich von Lichtenhain, który rządził tą okolicą w latach 1323–1326. [97](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) Może od niego wzięła się nazwa Lichtenhagen. To już nasz domysł.
 
@@ -22,7 +24,7 @@ Dokument sołtysa Clausa. Druk z 1921 roku. [1](https://polona.pl/preview/f931
 
 ### Jezioro z dokładnym adresem
 
-Claus dostał jeszcze coś. Mógł łowić „w małym jeziorku, które leży na ich polu, w brzezinie, i styka się ze Slochowem”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Slochow to najpewniej duże jezioro człuchowskie, na północ od wsi. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Claus dostał jeszcze coś. Mógł łowić „w małym jeziorku, które leży na ich polu, w brzezinie, i styka się ze Slochowem”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Może to duże jezioro człuchowskie, na północ od wsi. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Pewności nie ma. W 1351 roku Slochowem nazwano małe jezioro sołtysa w sąsiednich [Rychnowach](https://adamzorib.github.io/rychnowy/#doc-przywilej).
 
 ### Trzy dni w roku
 
@@ -270,13 +272,13 @@ Johannes Dobrindt, syn gospodarza, zaczynał w Debrznie. W 1907 roku zdał ma
 
 Ogłoszenie rzeźni z Ględowa w gazecie z Królewca, 30 czerwca 1910 roku. Lichtenhagen to Ględowo. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M6WLY2ZFDVK2UBA5MATWXMTNWCTJQM6R?issuepage=4)
 
-Zaczął to dziedzic, doktor von Ganse. Na ziemi Ględowa zbudował z pomocą spółdzielni wielką rzeźnię z chłodnią. Spółdzielnia upadła, a on stracił 120 tysięcy marek. Założył więc nową spółkę i miał w niej 80 tysięcy. Wspólnikami byli dziedzic Spohn i von Münchow z [Gockowa](https://adamzorib.github.io/gockowo/). Kierownik z Saksonii przysyłał świetne bilanse, a von Ganse musiał dopłacać kolejne tysiące. W końcu kierownika zwolniono. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7)
+Zaczął to dziedzic [Łoży](https://adamzorib.github.io/loza/#rada), doktor Max von Gause. Gazeta wydrukowała „von Ganse”, ale w ogłoszeniu sądu stoi Max Gause z Łoży. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38) Na ziemi Ględowa zbudował z pomocą spółdzielni wielką rzeźnię z chłodnią. Spółdzielnia upadła, a on stracił 120 tysięcy marek. Założył więc nową spółkę i miał w niej 80 tysięcy. Wspólnikami byli dziedzic Spohn i von Münchow z [Gockowa](https://adamzorib.github.io/gockowo/). Kierownik z Saksonii przysyłał świetne bilanse, a von Gause musiał dopłacać kolejne tysiące. W końcu kierownika zwolniono. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7)
 
-Kierownik poszedł do sądu. Przyniósł pisemne zapewnienia dwóch rzeźników, którzy skupowali dla firmy bydło. Twierdzili, że przez szparę w drzwiach usłyszeli słowa von Gansego i Spohna. Obaj dziedzice zaprzeczyli pod przysięgą. Sąd w Chojnicach uznał, że zapewnienia były nieprawdziwe, i skazał rzeźników na pół roku więzienia. Bronił ich Wolfgang Heine, adwokat z Berlina i poseł socjaldemokratów. Gazeta opisała to 8 maja 1911 roku. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) Co dokładnie mieli usłyszeć, nie napisała.
+Kierownik poszedł do sądu. Przyniósł pisemne zapewnienia dwóch rzeźników, którzy skupowali dla firmy bydło. Twierdzili, że przez szparę w drzwiach usłyszeli słowa von Gausego i Spohna. Obaj dziedzice zaprzeczyli pod przysięgą. Sąd w Chojnicach uznał, że zapewnienia były nieprawdziwe, i skazał rzeźników na pół roku więzienia. Bronił ich Wolfgang Heine, adwokat z Berlina i poseł socjaldemokratów. Gazeta opisała to 8 maja 1911 roku. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) Co dokładnie mieli usłyszeć, nie napisała.
 
 29 maja 1911 roku rzeźnia z pięcioma hektarami ziemi miała iść na licytację. W księdze gruntów jako właściciel stała Zachodniopruska Spółka Zbytu Produktów, najpewniej rolnych. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HO5MOAGS3P6EF6HSG6EWB56HKNP77B6D?issuepage=14) To najpewniej ta firma, której upadłość ogłoszono 6 marca 1911 roku. Jej majątkiem miał się zająć dziedzic Spohn. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_060_166101/page/n5) W sierpniu upadła też spółka Ostdeutsche Fleischindustrie przy dworcu. Gazeta podała wtedy nowy termin licytacji rzeźni, 24 października. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293) Kto ją kupił, nie wiemy.
 
-Ogłoszenia sądu podają kilka dat i nazwisk. Umowę pierwszej spółki podpisano 27 marca 1907 roku. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G6XGHC5T7B5VQIEX4BLHZ2LU6J4C5NN6?issuepage=35) Drugą, Ostdeutsche Fleischindustrie, założono 17 i 18 maja 1909 roku z kapitałem 95 tysięcy marek. Kierował nią kupiec Friedrich Kohlberg z Halle, miasta w pruskiej prowincji Saksonia. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TE2VNTMX6SBORNXDJ2SG6WBDF3WNEAQO?issuepage=28) To najpewniej on był „kierownikiem z Saksonii”. W lutym 1910 roku odszedł, a jego miejsce zajął dziedzic Leonhard Spohn z [Raciniewa](https://adamzorib.github.io/raciniewo/). [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MFY6BLNKJ77C5ODHVSNJ3UOVFK6MFGW?issuepage=30) Upadłość tej spółki zamknięto dopiero 3 kwietnia 1918 roku, po prawie siedmiu latach. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MI3NCC3S5SCYDP6L6DR2CPDFJLATX57T?issuepage=30)
+Ogłoszenia sądu podają kilka dat i nazwisk. Umowę pierwszej spółki podpisano 27 marca 1907 roku. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G6XGHC5T7B5VQIEX4BLHZ2LU6J4C5NN6?issuepage=35) Wspólników było jedenastu. Kierowali nią Max Gause i Adalbert von Münchow z Gockowa. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38) Drugą, Ostdeutsche Fleischindustrie, założono 17 i 18 maja 1909 roku z kapitałem 95 tysięcy marek. Kierował nią kupiec Friedrich Kohlberg z Halle, miasta w pruskiej prowincji Saksonia. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TE2VNTMX6SBORNXDJ2SG6WBDF3WNEAQO?issuepage=28) To najpewniej on był „kierownikiem z Saksonii”. W lutym 1910 roku odszedł, a jego miejsce zajął dziedzic Leonhard Spohn z [Raciniewa](https://adamzorib.github.io/raciniewo/). [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3MFY6BLNKJ77C5ODHVSNJ3UOVFK6MFGW?issuepage=30) Upadłość tej spółki zamknięto dopiero 3 kwietnia 1918 roku, po prawie siedmiu latach. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MI3NCC3S5SCYDP6L6DR2CPDFJLATX57T?issuepage=30)
 
 Gazeta pisała też o spółdzielni rzeźników z Ględowa. To najpewniej ta sama rzeźnia, a jej kierownik Spohn to najpewniej dziedzic z Raciniewa. Latem 1910 roku oszust zamówił w niej 25 funtów smalcu i 25 funtów słoniny. Kierownik mówił w sądzie, że zaufał, bo firma miała długą nazwę, a list był stanowczy. Smalec sprzedano potem taniej, niż kosztował. Sprawa wyszła na procesie w lipcu 1911 roku. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_174_166272)
 
@@ -528,6 +530,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1907** — Friedrich Bigalke kupuje majątek Augusthof. [99](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599200/page/n1)
 
+**27 III 1907** — Umowa pierwszej spółki rzeźni. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38)
+
 **30 VI 1910** — Rzeźnia z Ględowa ogłasza ceny w Królewcu. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M6WLY2ZFDVK2UBA5MATWXMTNWCTJQM6R?issuepage=4)
 
 **15 VIII 1911** — Upada spółka mięsna przy dworcu. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_195_166293)
@@ -676,7 +680,7 @@ Człuchowski dworzec, który przez lata należał do gminy Lichtenhagen. [34](ht
 
 ### Jezioro (Amts-See)
 
-Do niego dotykało małe jeziorko sołtysa Clausa. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Może do niego dotykało małe jeziorko sołtysa Clausa. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Rychnowy (Richnau)
 
@@ -734,7 +738,7 @@ Linia do Chojnic. W 1888 roku zawalił się tu gdzieś most. [54](http://maps.
 
 ### Brzeg jeziora (Amts-See)
 
-Gdzieś przy tym brzegu, w brzezinie, leżało jeziorko Clausa. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Może przy tym brzegu, w brzezinie, leżało jeziorko Clausa. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ## Lichtenhagen im Kreis Schlochau
 
@@ -1218,6 +1222,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 156. [„Die Presse”, Toruń, nr 146, czerwiec 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_146_170448/page/n5) · DE  
    Ogłoszenie izby rolniczej o licytacjach źrebiąt z Holandii. — Odczyt ze skanu · XII 2026
 
+157. [Deutscher Reichsanzeiger, 30 IV 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38) · DE  
+   S. 38: pierwsza spółka rzeźni, jedenastu wspólników. Kierują nią Adalbert von Münchow i Max Gause. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokument z 1376 roku i spis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokument z 1376 roku i spis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Ględowa, w: Ziemia Czarne, https://adamzorib.github.io/gledowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
